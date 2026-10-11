@@ -17,6 +17,7 @@
 - [🌍 World Physics](World-Physics)
 
 ### 🎨 Street Culture
+- [🎹 Cumbias Rival Gang & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War)
 - [🔥 Gabberina's Campaign & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign)
 - [🎨 Graffiti](Graffiti)
 - [📻 Gang Wars, Boombox & Mob Atlas](Gang-Wars-Boombox-and-Mob-Atlas)

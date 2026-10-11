@@ -41,3 +41,11 @@ JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in 
 - [ ] Research owner music references and finalize original crew identity, choreography, spectacular entrances and challenging cumbia events.
 - [ ] Extend shared gang-control, borrowed-ability removal and surprise post-event challenges to a coherent multi-rival campaign; finalize influence sharing, independent defeat states and competing-trigger arbitration.
 - [ ] Preserve earned event rewards, existing capabilities, provider-owned mobs, persistence, accessibility and performance/startup quality; attach native evidence before marking implementation complete.
+
+## Requested design: Phonkistas
+
+Owner-selected name for the phonk competing gang. [Full design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) · [Issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29). Design/backlog only.
+
+- [ ] Develop a distinctive phonk crew, skate/dance challenges and goosebump-worthy entrance/music/finale from the owner reference.
+- [ ] Integrate with Gabberina/Cumbias multi-rival control, borrowed-power removal, surprise challenges and independent persistent defeat; finalize contested influence and event arbitration.
+- [ ] Verify native gameplay, persistence, accessibility, licensing and performance/startup without regressions before release claims.

@@ -2,6 +2,8 @@
 
 > **Status: owner-approved name and requested gang; design / implementation backlog only. Not implemented or runtime-verified.** The owner selected **Phonkistas** on October 11, 2026 (UTC-06:00). Earlier naming suggestions are not alternate canon.
 
+Tracking: [Phonkistas issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29).
+
 ## Identity
 The **Phonkistas** are the phonk-themed major competing gang in JetSetCraft, alongside Gabberina's and the Cumbias. Give them an exceptional, distinctive skating and dance identity, memorable original characters and styling, intense fair challenges, and entrances/music intros that aim for goosebumps.
 

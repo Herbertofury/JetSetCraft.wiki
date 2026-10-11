@@ -31,3 +31,5 @@ JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in 
 - [ ] Complete original/licensed art/audio, accessibility, native single/multiplayer tests, save persistence and performance/startup profiling without capability loss or regressions.
 
 - [ ] Make full player takeover of a Gabberina-controlled mob gang remove its corresponding ability from their arsenal, visibly breaking related combos; verify ownership transitions, recapture rules, save/reload and multiplayer synchronization.
+
+- [ ] Add intense surprise Gabberina appearances and follow-on challenges after a normal mob event is defeated/completed when they retain some control of that gang. Preserve the original event result/rewards; test current influence, stripped abilities, pacing, duplicate/recursive triggers and persistent final defeat.

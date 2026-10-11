@@ -38,10 +38,21 @@ These examples are proposals to evaluate, not a promise that every mob or provid
 ### How combinations stay fun
 - Give individual crew members distinct roles and readable silhouettes; coordinate complementary abilities instead of giving everyone every power.
 - Mix abilities into deliberate sequences: telegraph → mobility/setup → pressure → recovery/counter window.
-- Explore campaign-linked ability pools based on gangs Gabberina's control, with clear loadout indicators and strategic ways to weaken them. This is a design option, not a finalized rule.
+- Tie borrowed mob abilities to controlled source gangs. Full player takeover removes the corresponding ability; see the core rule below.
 - Keep cooldowns, range, target selection, simultaneous hazards and crowd control bounded. No permanent stun-locks, unavoidable teleport hits or unreadable effect spam.
 - Preserve source mobs' UUIDs, ownership, inventories, AI, saves and provider state. Do not copy arbitrary entity internals or replace other mods' mobs to obtain powers.
 - Provide safe fallback kits when an optional provider is absent. Reconcile compatibility, licensing and assets per provider.
+
+## Core rule: take their gangs, strip their powers
+**Owner-requested gameplay rule:** when the player fully takes over a mob gang from Gabberina's, Gabberina's lose that gang's corresponding mob ability. This is a core campaign mechanic, not merely an optional ability-pool idea.
+
+The strategic loop is scout their current abilities → choose a gang whose power enables a dangerous combo → win full control → visibly strip that power from the rival crew → exploit the changed encounter → defend your gains and push toward final defeat. For example, taking their displacement source could dismantle a teleport-plus-burst combo; exact mob mappings remain design proposals.
+
+- Show each borrowed power's source gang and control state before a challenge, plus a clear ability-lost payoff when takeover completes.
+- Partial capture and contested ownership must not be presented as full takeover. Define the precise completion condition and a deterministic, server-authoritative transition.
+- Do not silently restore stripped powers during an encounter. Specify safe handling for already-started abilities and simultaneous ownership changes.
+- Decide and document whether full Gabberina recapture restores the associated ability, when that happens and how it is telegraphed. Recapture/restoration details remain to be finalized; preserve the persistent final-victory state.
+- Keep their core skating/dance mastery challenging after borrowed abilities are stripped, without secretly replacing the removed powers or erasing the player's strategic reward.
 
 ## Goosebump-level presentation for all gangs
 - Anticipation: recognizable motif, spatial approach cues, tension and contrast.
@@ -67,6 +78,9 @@ Audiovisual references still require direct review during design; this page does
 - [ ] Finalize roster, identities, outfits, ability kits, capture rules, progression, rewards and final-defeat conditions.
 - [ ] Build a mob-ability compatibility matrix with provenance, API boundaries, fallback behavior and safe combinations.
 - [ ] Prototype capture → defense → recapture → escalation → final victory.
+- [ ] Implement and test full takeover → corresponding rival ability removed, including meaningful combo disruption and visible source-gang/loadout feedback.
+- [ ] Define partial/contested control, simultaneous captures, in-flight ability handling and recapture/restoration rules.
+- [ ] Verify stripped powers remain unavailable after save/reload, disconnect/rejoin and server restart; synchronize the authoritative state to all clients.
 - [ ] Prototype ability choreography, telegraphs and counterplay before adding full visual spectacle.
 - [ ] Storyboard distinct gang entrances and music timing, with Gabberina's as the flagship.
 - [ ] Verify real gameplay animation, foot contact, momentum, grind/air transitions, recovery and group synchronization.

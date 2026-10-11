@@ -33,3 +33,11 @@ JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in 
 - [ ] Make full player takeover of a Gabberina-controlled mob gang remove its corresponding ability from their arsenal, visibly breaking related combos; verify ownership transitions, recapture rules, save/reload and multiplayer synchronization.
 
 - [ ] Add intense surprise Gabberina appearances and follow-on challenges after a normal mob event is defeated/completed when they retain some control of that gang. Preserve the original event result/rewards; test current influence, stripped abilities, pacing, duplicate/recursive triggers and persistent final defeat.
+
+## Requested design: the Cumbias and multi-rival gang war
+
+**Design/backlog, not shipped.** Add the Cumbias as another major competing gang alongside Gabberina's, with a distinctive Mexican cumbia music, dance/skate and visual identity. [Full Cumbias design, owner references and checklist](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War).
+
+- [ ] Research owner music references and finalize original crew identity, choreography, spectacular entrances and challenging cumbia events.
+- [ ] Extend shared gang-control, borrowed-ability removal and surprise post-event challenges to a coherent multi-rival campaign; finalize influence sharing, independent defeat states and competing-trigger arbitration.
+- [ ] Preserve earned event rewards, existing capabilities, provider-owned mobs, persistence, accessibility and performance/startup quality; attach native evidence before marking implementation complete.

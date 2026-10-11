@@ -128,3 +128,7 @@ The owner has added [the Cumbias](https://github.com/Herbertofury/JetSetCraft/wi
 - [ ] Preserve progress and independent defeated states; finalize overall campaign completion without silently reviving a defeated rival.
 
 This is an additional design requirement, not a shipped-feature claim.
+
+## Additional rival: Phonkistas
+
+The owner selected **Phonkistas** for the phonk gang. See the [full Phonkistas design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29). The campaign now includes Gabberina's, Cumbias and Phonkistas as major competing crews. Reconcile rival-specific control/powers, shared-source influence, surprise-event arbitration and independent persistent defeat. Preserve each crew's distinct music and dance/skate identity. This expands the design backlog; no implementation is claimed.

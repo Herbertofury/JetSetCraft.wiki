@@ -2064,3 +2064,6 @@ Premium art direction must be genuinely gang-specific: no repeated generic logo 
 - [ ] Implement ownership-driven ability removal with a clear player-facing payoff and reliable save/load and multiplayer synchronization.
 - [ ] Design and test recapture/restoration rules, contested transitions and final-victory persistence; avoid ambiguous mid-attack state changes.
 - [ ] Deliver the full campaign, presentation and quality checklist on the linked design page, including performance/startup improvements without capability loss or regressions.
+
+### Surprise post-event rival challenge
+Owner addition: after defeating/completing a normal mob event, Gabberina's may appear with an intense entrance and start a new challenge when they still have some control of that mob gang. Partial influence can qualify. See the linked campaign page for the sequence and full acceptance checklist. Preserve the original event win/rewards, honor current gang-control and stripped-ability state, prevent recursive/duplicate triggers and respect persistent final defeat. Design/backlog only.

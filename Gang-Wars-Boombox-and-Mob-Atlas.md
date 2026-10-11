@@ -2048,3 +2048,19 @@ The first curated wave covers **The Aether, Twilight Forest, The Undergarden, an
 Every curated gang must have a real collectible art path tied to the stable `gang_id`: discovery preview -> sticker/palette -> canonical graffiti tag -> full emblem/logo -> alternate throw-up/stencil/character mark -> prestige mural/masterpiece. Earned art is usable through JetSetCraft's normal Graffiti Gallery/selector/placement pipeline and may also feed supported ride, Boombox, Chapter, badge, and sticker surfaces. Rename/alias changes must never invalidate rewards, and provider removal must preserve unlock receipts for automatic restoration after reinstall.
 
 Premium art direction must be genuinely gang-specific: no repeated generic logo template, no default crown motif, no photoreal creature pasted beside generated text, and no recolor-only prestige art.
+
+
+## Owner-requested expansion: Gabberina's campaign (2026-10-10)
+
+**Design/backlog, not an implementation claim.** See the [full Gabberina's and Gang War campaign design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign) and [issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27).
+
+- Elite human female gabber skate-and-dance rival crew, with goosebump-inducing entrance, music intro, choreography and challenge escalation. Every gang should have a distinctive high-impact introduction; Gabberina's are the flagship.
+- Compete against them for control of other mob gangs through capture, defense, recapture and counterattacks until a persistent final defeat.
+- Give the crew a wild but readable mix of mob abilities, with clear tells, counterplay and fair combo limits.
+- **Control-to-ability rule:** fully taking a mob gang away from Gabberina control removes that gang's corresponding ability from their arsenal. Choosing which gang to capture lets the player strategically dismantle dangerous ability combinations. Partial progress alone does not count as full takeover.
+
+### Implementation to-do
+- [ ] Define the gang-to-ability mapping and full-takeover criterion.
+- [ ] Implement ownership-driven ability removal with a clear player-facing payoff and reliable save/load and multiplayer synchronization.
+- [ ] Design and test recapture/restoration rules, contested transitions and final-victory persistence; avoid ambiguous mid-attack state changes.
+- [ ] Deliver the full campaign, presentation and quality checklist on the linked design page, including performance/startup improvements without capability loss or regressions.

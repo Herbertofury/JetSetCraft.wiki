@@ -2067,3 +2067,9 @@ Premium art direction must be genuinely gang-specific: no repeated generic logo 
 
 ### Surprise post-event rival challenge
 Owner addition: after defeating/completing a normal mob event, Gabberina's may appear with an intense entrance and start a new challenge when they still have some control of that mob gang. Partial influence can qualify. See the linked campaign page for the sequence and full acceptance checklist. Preserve the original event win/rewards, honor current gang-control and stripped-ability state, prevent recursive/duplicate triggers and respect persistent final defeat. Design/backlog only.
+
+## Owner-requested rival expansion: the Cumbias (2026-10-11)
+
+**Design/backlog only.** The Cumbias join Gabberina's as another major competing gang, with an amazing Mexican cumbia-themed identity, distinct music, dance/skating, styling, entrances and challenges. Preserve both supplied Spotify references in the [full Cumbias design and implementation checklist](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War).
+
+Design the campaign to support multiple rivals coherently: source-gang influence/control, rival-specific borrowed powers and full-takeover removal, surprise challenges after normal events, independent defeat states and a clear overall resolution. Influence sharing, takeover thresholds and arbitration when multiple rivals can appear require explicit design and native tests. Existing original-mob, persistence, accessibility, performance and no-regression guarantees remain in force.

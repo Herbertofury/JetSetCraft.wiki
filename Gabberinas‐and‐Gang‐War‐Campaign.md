@@ -54,6 +54,26 @@ The strategic loop is scout their current abilities → choose a gang whose powe
 - Decide and document whether full Gabberina recapture restores the associated ability, when that happens and how it is telegraphed. Recapture/restoration details remain to be finalized; preserve the persistent final-victory state.
 - Keep their core skating/dance mastery challenging after borrowed abilities are stripped, without secretly replacing the removed powers or erasing the player's strategic reward.
 
+## Surprise mechanic: the rival encore
+**Owner-requested gameplay:** after the player defeats or completes a normal mob event, Gabberina's can make an intense surprise appearance and challenge the player to a new event **if they still have some control of that mob gang**. Partial influence can qualify; full rival ownership is not required. This links the world-control struggle directly to memorable moment-to-moment encounters.
+
+### Intended sequence
+1. Resolve the normal event properly: record its result, award earned rewards and finish its lifecycle.
+2. Check the completed event's source gang and Gabberina influence at that point. A gang fully taken away from them must not trigger an appearance through stale control data.
+3. An eligible encounter may roll a surprise rival appearance. Appearance is possible, not guaranteed after every normal event; exact chance and pacing remain tuning decisions.
+4. Shift from the apparent victory/breathing moment into a recognizable gabber motif, synchronized entrance, skating/dance formation and dramatic musical drop.
+5. Present the rival challenge and transition safely into a separate, clearly scored event. Preserve the original win even if the player loses or leaves this new challenge.
+
+### Proposed fairness and technical guardrails
+- Use a brief readable transition instead of unavoidable damage during the reveal. Surprise should excite rather than punish a successful normal event.
+- Tune frequency and eligibility so it stays special. Prevent recursive encore chains, duplicate event creation and repeated triggers from one completion callback.
+- Integrate their current ownership-derived ability kit: powers already stripped by full gang takeovers remain stripped during the surprise challenge.
+- Define participation/exit and multiplayer join rules; handle occupied arenas, death, disconnects, cancellation and chunk unload without losing the original rewards.
+- Respect persistent final defeat: no automatic campaign-hostile ambush after the completed ending, unless the player explicitly starts an optional replay mode.
+- Stage and test the actual entrance, music handoff, synchronized crew arrival and new challenge with accessibility modes and bounded client/server cost.
+
+These guardrails and detailed timing are design proposals to validate; the control-gated post-event surprise encounter itself is an explicit requirement.
+
 ## Goosebump-level presentation for all gangs
 - Anticipation: recognizable motif, spatial approach cues, tension and contrast.
 - Reveal: synchronize the musical drop, entrance silhouette, crew formation and signature movement phrase.
@@ -82,6 +102,10 @@ Audiovisual references still require direct review during design; this page does
 - [ ] Define partial/contested control, simultaneous captures, in-flight ability handling and recapture/restoration rules.
 - [ ] Verify stripped powers remain unavailable after save/reload, disconnect/rejoin and server restart; synchronize the authoritative state to all clients.
 - [ ] Prototype ability choreography, telegraphs and counterplay before adding full visual spectacle.
+- [ ] Implement eligible normal-event completion → control-gated surprise Gabberina entrance → separate rival challenge.
+- [ ] Test partial rival influence, no influence, full player takeover and persistent final defeat; use current control state after the normal event resolves.
+- [ ] Preserve original results/rewards through encore losses, exits, interruptions, reloads and multiplayer transitions; prevent duplicate or recursive triggers.
+- [ ] Playtest reveal timing, musical handoff, frequency and challenge transitions for surprise, intensity and fun without mandatory repetitive encounters.
 - [ ] Storyboard distinct gang entrances and music timing, with Gabberina's as the flagship.
 - [ ] Verify real gameplay animation, foot contact, momentum, grind/air transitions, recovery and group synchronization.
 - [ ] Test simultaneous challenges, interruption, retry, ties, loss/recovery, disconnect/rejoin, chunk unload and save/reload.

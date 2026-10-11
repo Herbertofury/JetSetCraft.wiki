@@ -118,3 +118,13 @@ Audiovisual references still require direct review during design; this page does
 - [ ] Attach native runtime evidence and update wiki/issue completion states only after the exact build passes.
 
 See also: [Gang Wars, Boombox & Mob Atlas](Gang-Wars-Boombox-and-Mob-Atlas) · [Territory & Reputation](Hangouts-Territory-and-Reputation) · [Roadmap](Roadmap) · [Testing](Testing-and-Verification).
+
+## Additional competing gang: the Cumbias
+
+The owner has added [the Cumbias](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War), a major Mexican cumbia-themed rival alongside Gabberina's. Reconcile this campaign with multiple competing crews rather than assuming Gabberina's are the only rival. Keep each crew's music, dance/skate identity, borrowed ability kits and defeat state distinctive.
+
+- [ ] Define multi-rival influence/control and ensure source-gang takeovers remove only the relevant rival's corresponding powers.
+- [ ] Define arbitration when more than one rival is eligible for a surprise post-event challenge; avoid overlapping event/audio starts.
+- [ ] Preserve progress and independent defeated states; finalize overall campaign completion without silently reviving a defeated rival.
+
+This is an additional design requirement, not a shipped-feature claim.

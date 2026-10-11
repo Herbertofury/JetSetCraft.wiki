@@ -74,3 +74,7 @@ For the Cumbias, give the reveal its own cumbia music handoff, performance stagi
 - [ ] Attach exact-build native evidence before marking implementation items complete or changing release claims.
 
 See also: [Gabberina's campaign](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign) · [Gang Wars master specification](Gang-Wars-Boombox-and-Mob-Atlas) · [Territory & Reputation](Hangouts-Territory-and-Reputation) · [Roadmap](Roadmap).
+
+## Additional rival: Phonkistas
+
+The owner selected **Phonkistas** for the phonk gang. See the [full Phonkistas design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29). The campaign now includes Gabberina's, Cumbias and Phonkistas as major competing crews. Reconcile rival-specific control/powers, shared-source influence, surprise-event arbitration and independent persistent defeat. Preserve each crew's distinct music and dance/skate identity. This expands the design backlog; no implementation is claimed.

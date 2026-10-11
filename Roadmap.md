@@ -19,3 +19,13 @@ JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in 
 - Never guess ambiguous player-head identity from texture or display-name heuristics.
 - Keep event casts bounded, chunk-safe, temporary, and ineligible for loot/XP/Street-Gear farming.
 - Require a fresh JAR, validators, real Forge GameTests, dedicated-server readiness, and exact artifact identity for every release claim.
+
+## Requested design: Gabberina's and gang-control campaign
+
+**To-do / design only; not shipped.** Full specification and acceptance checklist: [Gabberina's and Gang War Campaign](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign) · [Issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27).
+
+- [ ] Create an elite human female gabber skate/dance crew with spectacular outfits, seamless dancing while skating, and boss-level fair challenge.
+- [ ] Blend a wild mix of mob-inspired abilities into distinct crew kits, coordinated combos, readable telegraphs and counterplay; preserve provider-owned mobs and safe fallbacks.
+- [ ] Build player-versus-Gabberina gang capture, defense, recapture and counterattack progression through a persistent final defeat.
+- [ ] Give every mob gang goosebump-worthy entrances, music intros and challenges; Gabberina's is the flagship treatment.
+- [ ] Complete original/licensed art/audio, accessibility, native single/multiplayer tests, save persistence and performance/startup profiling without capability loss or regressions.

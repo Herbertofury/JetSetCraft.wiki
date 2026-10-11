@@ -2,6 +2,8 @@
 
 > **Status: owner-requested design / implementation backlog. Not implemented or runtime-verified.** Requested October 11, 2026 (UTC-06:00). Preserve all existing released features and compatibility.
 
+Tracking: [Cumbias issue #28](https://github.com/Herbertofury/JetSetCraft/issues/28) · [Gabberina campaign issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27)
+
 ## Identity and experience
 **The Cumbias** are another major competing gang alongside Gabberina's, centered on an amazing **Mexican cumbia** identity. Give them their own elite skating, dancing, music, fashion, crew personality and challenging events. They should feel like a fully realized rival, not a Gabberina reskin.
 

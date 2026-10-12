@@ -97,6 +97,32 @@ Decorations should be batched rather than one ticking entity per rendered block.
 
 Real existing lava, fire and other native hazards remain real unless explicitly stated event rules provide participant-only recovery. No hidden global immunity, weather changes or biome rewrites. Claim adapters need allowed/denied/unknown results; unknown protection cannot be guessed away from block palettes.
 
+## Biome-native materials and visual palettes
+
+**Explicit owner requirement:** generated rails, fences, platforms, ramps, supports, trim and arena scenery must use textures and material families that belong to the surrounding biome and local terrain. The result should look natural, varied and exciting rather than like the same generic course pasted into every biome. This applies to vanilla and modded biomes and to boss-arena presentation derived from the source area.
+
+- **Warped Nether areas:** use warped-wood/fence-style rail supports and matching local Nether stone accents. Crimson areas should receive their own crimson palette rather than the warped palette by default.
+- **Ocean areas:** use ocean-appropriate local stone, sand, gravel and suitable reef-themed visual accents according to the actual site; do not assume every ocean has coral or prismarine. Keep underwater routes and grind surfaces readable.
+- **Other vanilla and modded areas:** prefer the local wood, stone and related fence/slab/wall material families actually associated with that biome. Support provider-specific block textures and models where compatible. Do not substitute generic oak merely because a biome comes from another mod.
+
+### Proposed palette resolver and safeguards
+
+Use data-driven biome/tag-to-material-family mappings plus bounded sampling of natural nearby terrain. Allow modpack/provider overrides and validate registry IDs and available variants. Sampling must not treat a player build, machine, container, rare ore or unrelated structure as permission to copy its palette or behavior. A nearby block alone does not establish biome provenance.
+
+Select coherent roles: structural wood/stone, grindable rail surface, supports, platform faces, trim and readable course accents. Match textures through the active resource pack where supported; validate unusual connected textures, custom models and block-entity renderers rather than assuming universal compatibility. Blend deliberately across biome boundaries while maintaining a readable course identity.
+
+These are **event-owned visual material representations**, not harvesting or placing those source blocks. Keep collision/grind geometry explicit and movement-tested independently of the decorative fence/block model; cosmetic selection must not silently change friction, damage, fluids, loot, ticking or provider behavior. Material-dependent movement must be an explicit advertised and tested course rule. Never instantiate a functional machine/block entity just to borrow its appearance.
+
+For missing providers, unsupported models or absent fence/slab variants, fall back through a validated same-family or biome-compatible palette. Record the fallback for debugging and preserve fair geometry. Revalidate resources and the accepted manifest before activation; avoid disruptive mid-event palette/geometry changes. Cache resolved palettes with resource/configuration invalidation rather than scanning registries or terrain every frame.
+
+### Acceptance requirements
+
+- [ ] Verify visually distinct, locally coherent warped/crimson, forest, ice, cave, ocean and representative modded-biome courses and source-themed boss arenas.
+- [ ] Verify rails, fences, supports and platforms use compatible local material families, including biome-boundary transitions and missing-provider fallbacks.
+- [ ] Test resource-pack reloads, unusual/custom block models, multiplayer consistency, underwater visibility and nighttime light effects.
+- [ ] Prove material styling causes no source-world edits, block harvesting, functional block side effects, resource drops or cleanup residue.
+- [ ] Compare generation/startup/rendering costs and preserve collision, grindability, readable hazards and the full feature set.
+
 ## Fair gang racing and tag battles
 
 AI uses legal movement modes and executable graph edges, with skill expressed through route choice, consistency, reaction, teamwork and risk. Preserve the existing prohibition on impossible acceleration, omniscient input reading and teleport catch-up.

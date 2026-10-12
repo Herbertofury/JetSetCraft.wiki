@@ -40,7 +40,6 @@ Existing naming safeguards apply:
 | HARD-MUSIC-007 | [Norti im Keller](https://open.spotify.com/track/4t9FZVEFlMaqwf6pHBgVXa?si=03a7f551a4924100) | Supplied preview: HRDSND and NorTekk, 2025; direct metadata verification pending | Audio/beat/phrase analysis pending |
 | HARD-MUSIC-008 | [die stimmen gewinnen langsam - super slowed](https://open.spotify.com/track/7CjmcalrGQc5maOr8MdXKx?si=3ceea751739a4cf8) | Supplied preview: Römi, 2026; direct metadata verification pending | Audio/beat/phrase analysis pending |
 | HARD-MUSIC-009 | [Ich.. Eh.. Oh.. Tschuldigung](https://open.spotify.com/track/2a3adP1A91p4xpCPk8Bpae?si=8e5e4c6bb01044ba) | Supplied preview: LuuZz, 2022; direct metadata verification pending | Audio/beat/phrase analysis pending |
-
 | HARD-MUSIC-010 | [Lype](https://open.spotify.com/track/010DykiK7GYq4q5kFeYDfA?si=3f3b06890ac54708) | Supplied preview: Actek, N/CK, E·F·N; 2025; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-011 | [Schall - Greb Levah Remix](https://open.spotify.com/track/0tTMUkllkfn8vOVdlN4TRX?si=f61c59e7d98f4df7) | Supplied preview: Thomas Schumacher, Greb Levah; 2025; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 

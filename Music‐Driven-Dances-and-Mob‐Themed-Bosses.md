@@ -16,6 +16,35 @@ The emotional target is exceptional fun, variety and goosebump-level impact. Val
 
 **Owner clarification:** Gabberina's music and dance identity is a mix of **jumpstyle, gabber and hardtekk**. Treat this blend as explicit creative direction. Exact proportions, song sequencing and movement combinations remain design decisions; do not reduce the crew to a gabber-only style.
 
+## Solo-to-crew choreography for players and enemies
+
+**Major explicit owner requirement:** build an amazing shared choreography system for **both players and enemies**. A participant can emote/dance alone or begin crew choreography that teammates join. Opposing gangs can go **head-to-head** with their members performing together. This must work both **while skating** and **during normal on-foot dancing**, retaining the music-generated/driven choreography ambition and fun variety. This is requested design, not a shipped feature claim.
+
+The owner's fourth Cumbias dance reference, **CUM-DANCE-004**, is included below. Its movement and group formations have not been visually reviewed; the system requirement comes from the owner's text, not assumed video contents.
+
+### Proposed interaction and acceptance design
+
+The following details are proposals to design and validate, rather than extra owner-approved mechanics or claims of implementation:
+
+- Support a clear solo → invite/join → synchronized crew → rival call-and-response/head-to-head → finish/return-to-solo flow. Define who can lead, who may join, membership/permission rules, spectators and how a player starts or leaves without ambiguity.
+- Align joins, leaves and phrase changes to suitable beat/bar/phrase boundaries so late arrivals and departures feel musical. Give crew members varied complementary roles, mirrored/answering phrases and formation choices rather than identical clone motion.
+- Preserve input agency. Joining player-controlled choreography should be deliberate, with clear exit/cancel and safe transitions back to ordinary movement/combat. Avoid forced player lock, involuntary camera control or enemy actions commandeering the player's character.
+- Preserve continuity when the leader leaves, a member disconnects, someone changes movement mode, or an event is interrupted. Define handoff/continuation, recovery and graceful solo fallback when no eligible teammates remain.
+- Make moving skate formations respect speed, momentum, terrain, obstacles, personal space and collision avoidance. Test curves, stops, grinds, airborne/landing transitions and constrained areas; adapt spacing or formation safely instead of clipping, teleporting members or freezing the scene.
+- Define on-foot ↔ skating transitions and mixed-mode eligibility explicitly. Shared music and event state should remain coherent through compatible transitions; unsupported combinations need visible, graceful behavior.
+- Let player and enemy crews express distinct identities during head-to-head routines, with fair readable timing, roles and interaction. Decide whether a particular routine is social, scored, competitive or tied to a campaign event; do not invent automatic wins, rewards or combat rules.
+- Use server-authoritative participation/event state and synchronized music/phrase timing for significant choreography choices. Test multiple clients, late join, packet delay, disconnect/rejoin, competing join/leave requests, simultaneous crew routines, save/reload and clean cancellation.
+- Respect muted play, reduced motion/flashing, readable cues and existing accessibility controls. Keep solo use enjoyable without requiring a full team.
+- Preserve the no-content/no-population-cap and no-regression direction. Optimize formation solving, animation, timing, networking and startup/loading through profiling; do not solve cost by arbitrarily shrinking content or supported participation. Existing chunk-safe temporary-event lifecycle and safety rules remain intact.
+
+### Shared-system to-do
+
+- [ ] Specify player and enemy solo emotes, teammate joining, crew membership/leadership and rival head-to-head participation for skating and on-foot dance.
+- [ ] Prototype music-driven solo-to-group choreography with complementary member roles and dynamic formations in both movement modes.
+- [ ] Validate beat/phrase-aligned join/leave, leader handoff, input agency, interruption recovery, mode transitions and graceful solo fallback.
+- [ ] Test moving formation collision/terrain safety, synchronized multiplayer timelines and repeated/interrupted/late-join flows under realistic network conditions.
+- [ ] Native playtest for fun, responsiveness, crew identity and spectacle; profile full participation without arbitrary content/population caps or startup/gameplay regressions.
+
 ## Requirement versus proposed implementation
 
 Music-driven/generated choreography is required. The generation method is not selected: authored movement phrases sequenced from track metadata, procedural generation, offline generation, runtime generation, or a hybrid still need evaluation. Do not silently reinterpret this requirement as only playing music over fixed generic animations, and do not claim an AI/model or audio-analysis pipeline already exists.
@@ -55,13 +84,14 @@ This requirement expands the shared [Gang Wars master specification](https://git
 
 ## Extendable owner reference register
 
-**Review status:** all four original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All four video entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
+**Review status:** all five original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All five video entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
 
 | Reference ID | Faction / mob / style key | Original owner URL | Owner-supplied purpose | Review and observations |
 | --- | --- | --- | --- | --- |
 | CUM-DANCE-001 | Cumbias / general / cumbia dance reference | https://www.tiktok.com/@elialaluviano/video/7682240992384126229 | Desired Cumbias dance inspiration | Pending; no visual observations |
 | CUM-DANCE-002 | Cumbias / general / cumbia dance reference | https://www.tiktok.com/@lachina1451/video/7679595256660233492?is_from_webapp=1&sender_device=pc | Desired Cumbias dance inspiration | Pending; no visual observations |
 | CUM-DANCE-003 | Cumbias / general / cumbia dance reference | https://www.tiktok.com/@lachina1451/video/7678164832519982357?is_from_webapp=1&sender_device=pc | Desired Cumbias dance inspiration | Pending; no visual observations |
+| CUM-DANCE-004 | Cumbias / general / choreography reference | https://www.tiktok.com/@luxurychoreograph/video/7695485710962380046 | Additional desired Cumbias dance inspiration supplied with solo-to-crew system request | Pending; no visual observations |
 | GAB-HORSE-001 | Gabberina's / horse / Hakken Horse concept | https://www.tiktok.com/@twi68536/video/7695409049591876878?is_from_webapp=1&sender_device=pc | Human gang leader dressed as a horse; music-generated mob-themed boss example | Pending; description comes from owner, not independent viewing |
 
 For new entries, record stable reference ID; faction; mob or general scope; owner-requested style/purpose; original URL; review status/date; reviewer; observed timestamps and factual motion/music notes only after viewing; possible original adaptation; provenance/rights status; related design/issue. Preserve unavailable links so the owner can provide an accessible reference later. Deduplicate exact repeats without dropping distinct clips or owner annotations.

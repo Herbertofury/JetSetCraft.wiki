@@ -296,3 +296,11 @@ Track shared music/presentation work in [issue #30](https://github.com/Herbertof
 ## Linked course research and latest Hardtekkas references
 
 [Full terrain-aware circuits, boss arenas and underwater skating research](Terrain‐Aware-Event-Circuits-and-Boss-Arenas) defines the non-destructive course and night-rave lifecycle. [Hardtekkas](Hardtekkas#owner-music-reference-register) retains the complete growing collection of owner-selected songs, including DOPPLER, Ober Mega Affen Geil, Sonntagskorg, Norti im Keller and die stimmen gewinnen langsam - super slowed. Metadata and audio-review limitations are recorded per entry; these are references, not claims of implemented playback.
+
+
+## Latest approved rival roster: six crews
+
+The owner selected **[Krumpaz](Krumpaz)** for krump and **[Footworkas](Footworkas)** for Chicago footwork. They join Gabberina's, Cumbias, Phonkistas and Hardtekkas; this six-crew roster supersedes earlier four-rival expansion counts without deleting prior identities or requirements. [Implementation and music-audition backlog #33](https://github.com/Herbertofury/JetSetCraft/issues/33).
+
+The new pages contain six Krumpaz and seven Footworkas researched listening candidates. These are recommendations awaiting audition/selection, not owner-approved production tracks. Shared control/power removal, independent defeats, surprise arbitration, choreography, music/rave, customization and safe-course systems must support all six. Final rosters and new unlock thresholds remain open; no implementation claimed.
+

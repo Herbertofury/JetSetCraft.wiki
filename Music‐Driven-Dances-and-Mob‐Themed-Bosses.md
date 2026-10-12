@@ -181,3 +181,118 @@ Preserve the existing no-cap / no-regression / startup-performance direction. Do
 - [ ] Attach exact-build native runtime captures, test results, performance comparison and asset/music provenance before checking implementation complete or updating release claims.
 
 Related planning: [Hardtekkas issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31), [Gabberina issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27), [Cumbias issue #28](https://github.com/Herbertofury/JetSetCraft/issues/28), [Phonkistas issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29), [Roadmap](https://github.com/Herbertofury/JetSetCraft/wiki/Roadmap).
+
+## Major requirement: now-playing reveals, radio and reputation style perks
+
+### Explicit owner goals
+
+- Show a **stylish title-and-artist reveal when music starts**, making the track feel part of JetSetCraft's presentation.
+- Provide **in-game radio/music selection**.
+- Pursue **Spotify integration** as an optional authorized music provider.
+- Let **reputation perks unlock customization of mobs' music and dance style**.
+
+These are design goals and actionable backlog, not shipped or runtime-verified capabilities. Specific UI layouts, available sources, thresholds, ownership rules and technical interfaces below are proposals to finalize.
+
+### Proposed now-playing and radio experience
+
+Use one provider-neutral UI contract for game-native licensed music, authorized music packs and an optional approved Spotify adapter. Identify the actual source, title and credited artists accurately. Show the reveal only after music has actually started or a confirmed track change occurs; queued, buffering, unavailable, paused and disconnected are distinct states. Deduplicate repeated callbacks and do not restart a reveal on every reactive stem change.
+
+Explore a compact animated title card with a readable persistent now-playing panel, dismiss/replay behavior, adjustable presentation intensity, reduced motion and screen-safe placement. Preserve gameplay warnings, HUD readability and player control. Spotify metadata, attribution and unmodified artwork must follow the applicable [Spotify design requirements](https://developer.spotify.com/documentation/design); any alternate branding requires its own approved scope.
+
+The radio selector should expose permitted stations/tracks/packs, source and connection status, current selection and unavailable-content feedback. Search/favorites, station organization, shuffle and queue behavior are proposals rather than promises of specific API availability. Define interaction between personal listening, faction/event music, reactive gameplay music and server-controlled shared events. Give the active musical context one coherent mix/ownership policy; no competing full tracks or silent takeover of another player's listening.
+
+### Optional Spotify provider: approved scope and verified capabilities
+
+Plan the Spotify adapter against the **actual authorized API and contractual scope**, with verification before release. Do not treat a normal subscription, a reference song link or a playback selection as synchronization, remix, redistribution or broadcast permission. Keep private authorization records outside public wiki/issues; this specification makes no claim of an official partnership or endorsement.
+
+Document an explicit capability matrix: metadata/catalog display; playback/control; gameplay-triggered changes; audiovisual/beat synchronization; analysis/derived beat data; stems/transforms; per-listener playback; multiplayer/group use; distribution and production/API access. Enable only capabilities covered by both the actual permission and available technical interface. Standard public rules remain relevant wherever no applicable exception exists: [Developer Policy](https://developer.spotify.com/policy), [Developer Terms](https://developer.spotify.com/terms).
+
+The [currently-playing Web API](https://developer.spotify.com/documentation/web-api/reference/get-the-users-currently-playing-track) supplies playback state/track metadata, not audio samples. [Connect playback control](https://developer.spotify.com/documentation/web-api/reference/start-a-users-playback) acts on an eligible Spotify player. The [Web Playback SDK](https://developer.spotify.com/documentation/web-playback-sdk) is a browser JavaScript library rather than a native Java/Forge audio engine; its [documented state/control interfaces](https://developer.spotify.com/documentation/web-playback-sdk/reference) do not provide a general raw-audio/stem extraction path or a sample-accurate game timing guarantee.
+
+Therefore retain a **separate, first-class original/commissioned or appropriately game-licensed reactive audio engine** for combat accents, trick chains, combo payoffs and deterministic crew choreography. Do not promise that Connect/SDK playback alone can deliver stems, hit-by-hit remixing, exact beat jumps or synchronized multiplayer music. Advanced approved partner capabilities must be documented and tested on their actual delivery path. Never rip/cache-capture Spotify audio, reverse-engineer a decoder or move restricted behavior into a companion as a workaround.
+
+Keep remote/provider requests asynchronous and outside render/tick-critical paths. Serialize/cancel stale selection requests, avoid one API command per hit/trick, honor rate limits and expose offline/missing-device/expired-authorization/unavailable-track states. The base mod must start and remain playable without Spotify, an account, a subscription or a network connection. Future authorization/security design must use supported flows, minimum scopes and protected client-local credentials, with disconnect/revocation and no tokens in the JAR, game server, logs or packets. This documentation performs no account setup or authorization grant.
+
+For multiplayer, distinguish a player's personal playback from authorized shared event audio. Do not broadcast another person's Spotify audio or credentials; group synchronization requires its own permission/capability. Default to independently authorized per-listener playback where supported, while the server distributes only permitted game/cue state. Preserve fair scoring and shared choreography when tracks differ by account, region or availability. Personal files must not be automatically uploaded or redistributed.
+
+### Reputation-unlocked mob music and dance customization
+
+Use the existing [canonical gang reputation](Hangouts-Territory-and-Reputation#canonical-gang-reputation) and stable gang-ID architecture. The master design already assigns naming rights to configured Friendly reputation. **The owner has not specified the thresholds for these new music/dance perks:** decide whether Friendly or another configured rank unlocks each capability rather than assigning numbers or treating Crew Naming Rights as automatic permission for all style changes.
+
+Proposed design/acceptance:
+- Distinguish the player's unlocked customization entitlement, their saved preference, server/world authority and the currently valid presentation. Reputation is tracked by player UUID + gang ID, not farmed separately from each spawned mob.
+- Let an eligible player choose supported music/style profiles and restore canonical faction/mob presentation. Define whether a choice affects personal UI/listening, an owned/allied gang, a local chapter, a specific event or the shared world. Personal preferences must not silently overwrite other players' styles.
+- Shared or public event changes follow server permissions and explicit ownership/leadership rules. Specify voting/permissions where applicable, and behavior for conflicting edits, operator locks, reputation loss, betrayal/reconciliation and ownership changes.
+- Preserve gang ID, source entities/UUIDs, provider state, control, borrowed powers, membership, rewards, boss identity rules and persistent defeat. A cosmetic/music preference must not reset progress, duplicate rewards, restore stripped abilities or revive a defeated faction.
+- A chosen dance must suit the actual anatomy/rig, proportions, contact, locomotion, terrain, skating momentum and transitions. Maintain characteristic mob identity and safe missing-adapter/provider behavior instead of forcing every creature onto humanoid motion.
+- Keep music-driven variation and shared solo-to-crew/head-to-head choreography coherent. Apply significant shared style/timeline changes at safe boundaries, while preserving immediate input and voluntary participation.
+- Define restrictions during an active scored event so a style edit cannot obscure hazards, change score windows or invalidate another player's challenge. Preserve readable counters and accessibility.
+- Selecting a track/style grants no recording, remix, choreography-asset or distribution rights. Expose only the capabilities and assets actually authorized for the chosen source; retain the original/licensed fallback.
+
+### Actionable radio, provider and style-perk backlog
+
+- [ ] Specify provider-neutral playback/metadata/capability contracts and radio/now-playing state transitions with truthful confirmation and source attribution.
+- [ ] Prototype title/artist reveal, persistent readable now-playing UI, radio selection and reduced-motion/dismiss behavior using original or appropriately licensed music.
+- [ ] Define event/faction radio versus personal listening priority, clean music handoffs and compatible coupling to reactive combo/crew choreography.
+- [ ] Map actual Spotify approval and API access to each intended capability privately; publish only a safe capability/status summary and independently verify release prerequisites.
+- [ ] Prototype only approved Spotify metadata/control/playback routes; test actual platform support and graceful fallbacks without promising stems or sample-accurate synchronization.
+- [ ] Verify no secret in distributed builds, no credentials/audio relayed through game servers, explicit per-player opt-in/disconnect and robust network/rate-limit recovery.
+- [ ] Resolve reputation ranks/thresholds, unlocks, affected mob/gang scope, personal/shared permissions, canonical restore and rank-loss/ownership-change behavior for music/dance customization.
+- [ ] Implement an extendable compatible mob × rig × dance/music-style matrix and safe event-boundary application while preserving identity, momentum, powers and defeat records.
+- [ ] Test repeated starts, rapid selection changes, missing assets/device, muted audio, offline/expired provider access, denied capabilities and incompatible profiles.
+- [ ] Test two players with different preferences, concurrent shared edits, unauthorized changes, late joins, lag, disconnect/rejoin, save/reload, restart and provider removal.
+- [ ] Test varied mob rigs and terrain, on-foot/skating transitions, solo/crew formation continuity, source-mob preservation, clear telegraphs and canonical reset.
+- [ ] Profile client/server/audio/network cost, caches, startup/loading and large style/reference collections without feature loss, arbitrary content/participation caps or regressions.
+- [ ] Attach exact-build native captures, tests, performance comparisons, accessibility review and authorized asset/provider provenance before implementation or release claims.
+
+Shared implementation remains in [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30); faction-specific references stay on their gang pages/issues.
+
+## Major requirement: nighttime music-synchronized rave presentation
+
+**Explicit owner goal:** when it is night, course generation should add lights and lasers synchronized to the music, creating a full rave atmosphere while the player skates and chains tricks. The owner's flagship quality target is the feeling of going to **“the best rave ever on earth”**: exceptionally fun, immersive and goosebump-inducing, not merely a few extra lights. Carry that ambition through playable movement, musical escalation, original audiovisual art direction, crew energy and competitive areas, rather than only an entrance cinematic. This is an aspirational experience to validate through native playtests, not a guaranteed emotional reaction. This is requested design/backlog; no renderer, course generator or gameplay implementation is claimed.
+
+### Proposed presentation and safety design
+
+- Detect the actual nighttime/environment context of the event. Define dimension-specific sky/light behavior and whether local ambient conditions qualify; do not change world time, weather or the environment merely to force a rave.
+- Build a temporary, biome/terrain-aware lighting layout alongside the course: safe fixture/beam positions, sightlines, skate routes, arena boundaries and audience readability. Use original visual motifs fitting the current faction, mob style, music source and course setting.
+- Represent lights, emissive accents, lasers and musical patterns as **transient rendering effects/event-owned presentation**, not permanent light blocks or edits to vanilla/player builds. Laser beams are visual effects, not damage, collision obstacles, block breakers or real gameplay hazards unless a separate mechanic is explicitly designed and approved.
+- Use approved beat/bar/phrase/section/accent data to generate coherent pulses, moving beams, color/intensity changes and combo accents. Coordinate with the same significant music/crew timeline used by reactive fights, trick chains and choreography. Never delay player input or physics to fit lighting.
+- Respect the selected provider's actual capabilities and rights. A Spotify track selection alone does not supply beat analysis, authorize visual synchronization or guarantee timing. Use permitted metadata/cues when available; otherwise expose a clear supported fallback rather than claiming exact music sync. Original/licensed game-native music remains the foundation for exact reactive timing.
+- Preserve visibility of terrain, hazards, grind rails, opponents, score cues and exits. Avoid bright beams or strobing that hide critical play information. Spectacle should come from musical composition, spatial design and movement, with reasonable brightness.
+- Provide reduced-flash and no-strobe alternatives, reduced-motion options, adjustable effect intensity/brightness and complete disabling of nonessential lighting effects. Muted play keeps useful visual rhythm cues without mandatory flashing. Do not make accessibility settings change scoring, unlocks or competitive difficulty.
+- Synchronize significant effect/cue state to event-authoritative timing where necessary, while rendering locally. Define late join, drift recovery, incompatible shader/resource-pack behavior and low-performance rendering without sending per-particle network updates.
+- Attach effects to the temporary event lifecycle. Clear them on finish, exit, cancellation, death where appropriate, disconnect, chunk unload, provider/music handoff and server/world shutdown. Never leave persistent beams, lights, audio or orphan controllers after an event.
+- Profile allocation, draw calls, shaders, particles, transparency/overdraw, visibility checks, memory and startup/loading. Use appropriate spatial/visibility culling, reusable buffers, cached layouts and adjustable visual quality. Retain gameplay content and participation; optimize rendering rather than imposing arbitrary roster/content limits or removing capabilities. No required shader/mod dependency may be introduced silently.
+
+### Combo-reactive rave and crew reactions
+
+**Explicit owner clarification:** make the presentation react entertainingly when participants pull off chained tricks and combos. Apply the established Killer Instinct-inspired payoff goal to **players and rivals**, with music, lights, lasers and crew reactions escalating together around meaningful confirmed chain milestones.
+
+Proposed design/acceptance:
+- Coordinate musical accents/layers, beam patterns, spatial lighting and short original crew hype/answering gestures around successful tricks, confirmed landings, rising combo tiers, major payoffs and breaks/recovery.
+- Give factions and mob crews distinctive reactions with coherent variation; avoid every member repeating the same cheer or every hit triggering the maximum spectacle.
+- Respect actual combat/trick outcomes and authoritative scoring. Never invent success, delay inputs/hits/physics for a beat, alter earned rewards, or steal control from a player to perform a reaction.
+- Preserve readable telegraphs, routes, opponents and UI under peak spectacle. Keep reactions compatible with the mob's rig, locomotion and event role; a rival celebration must not silently bypass its recovery or counterplay rules.
+- Arbitrate simultaneous player/rival milestones so music, announcer and effects remain intelligible. Reduced-flash/no-strobe, reduced motion, brightness and effect/announcer controls apply to the entire combined payoff.
+- [ ] Prototype player and rival chain escalation, successful landing/payoff, break and recovery with synchronized but varied music/light/laser/crew responses.
+- [ ] Test simultaneous chains, short/repeated combos, network corrections, cancellation and replay for fair readable timing without audiovisual spam.
+- [ ] Verify native frame/tick stability, complete event cleanup and accessibility at peak intensity without reducing gameplay content or supported participation.
+
+### Actionable nighttime-rave backlog
+
+- [ ] Define nighttime/dimension eligibility and event-owned lighting descriptors in the temporary biome/terrain-aware course contract without modifying world time or source terrain.
+- [ ] Prototype one native nighttime skate/trick course with a readable, musically coherent light/laser layout and original faction motifs.
+- [ ] Integrate permitted music cues, reactive combo escalation, solo/crew performance and safe track/provider handoffs; distinguish supported exact timing from approximate or unavailable sync.
+- [ ] Validate terrain/route visibility, collision-free visual effects, no unintended damage or world edits, and preservation of vanilla/player builds.
+- [ ] Implement reduced-flash/no-strobe, brightness/intensity and reduced-motion/off controls; test that essential cues and fairness remain available.
+- [ ] Test late join, lag, reconnect, simultaneous events, chunk transitions, daylight transition, dimension change, cancellation and finish cleanup.
+- [ ] Test shader/resource-pack combinations and optional-mod present/absent behavior with safe local fallbacks.
+- [ ] Profile stable frame/tick time, memory, graphics/network cost and startup/loading on representative systems without content/participation caps or feature regressions.
+- [ ] Playtest the whole rave as a flagship experience: musical coherence, movement flow, crowd/crew energy, combo escalation, spatial composition, fun and goosebump-level impact. A checklist of extra lights alone is insufficient. Iterate from real player feedback.
+- [ ] Attach exact-build native nighttime captures, cleanup tests, accessibility review and performance comparisons before claiming completion.
+
+Track shared music/presentation work in [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30), and crosslink the temporary-course design when that page is published.
+
+## Linked course research and latest Hardtekkas references
+
+[Full terrain-aware circuits, boss arenas and underwater skating research](Terrain‐Aware-Event-Circuits-and-Boss-Arenas) defines the non-destructive course and night-rave lifecycle. [Hardtekkas](Hardtekkas#owner-music-reference-register) retains all eight owner-selected songs, including DOPPLER, Ober Mega Affen Geil, Sonntagskorg, Norti im Keller and die stimmen gewinnen langsam - super slowed. Metadata and audio-review limitations are recorded per entry; these are references, not claims of implemented playback.

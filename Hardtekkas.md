@@ -49,6 +49,7 @@ Existing naming safeguards apply:
 | HARD-MUSIC-016 | [Down in it](https://open.spotify.com/track/0d0JBfJwEvJCBhcTPzzL0B?si=914fe7aaf299465f) | Supplied preview: Greb Levah; 2025; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-017 | [JUMPTEKK](https://open.spotify.com/track/0mc3OB4aJW94vc2w1RhtxH?si=0a287fd16d68455c) | Supplied preview: Richard Joni; HARDTEKK UNTIL WE DIE; 2026; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-018 | [Move](https://open.spotify.com/track/1VaUj8bPazY7Nq7E2K0xwg?si=64db9fab0f044f83) | Supplied preview: Greb Levah; 2024; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
+| HARD-MUSIC-019 | [Druckwelle](https://open.spotify.com/track/6CJnNF7hE1UZTVLhCQpwYe?si=998ec67ab4b74586) | Supplied preview: Kannadiss, HRDSND; 2023; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 

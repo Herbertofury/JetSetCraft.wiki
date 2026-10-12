@@ -18,6 +18,8 @@
 - [🌍 World Physics](World-Physics)
 
 ### 🎨 Street Culture
+- [💥 Krumpaz — Krump Crew](Krumpaz)
+- [👟 Footworkas — Chicago Footwork](Footworkas)
 - [🎶 Reactive Music, Dances & Mob Bosses](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses)
 - [⚡ Hardtekkas & Tekkistas To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Hardtekkas)
 - [🔊 Phonkistas & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas)

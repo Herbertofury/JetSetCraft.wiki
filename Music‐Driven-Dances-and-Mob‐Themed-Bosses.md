@@ -14,6 +14,8 @@
 
 The emotional target is exceptional fun, variety and goosebump-level impact. Validate it through actual playtests and animation review rather than claiming a guaranteed physical reaction.
 
+**Owner clarification:** Gabberina's music and dance identity is a mix of **jumpstyle, gabber and hardtekk**. Treat this blend as explicit creative direction. Exact proportions, song sequencing and movement combinations remain design decisions; do not reduce the crew to a gabber-only style.
+
 ## Requirement versus proposed implementation
 
 Music-driven/generated choreography is required. The generation method is not selected: authored movement phrases sequenced from track metadata, procedural generation, offline generation, runtime generation, or a hybrid still need evaluation. Do not silently reinterpret this requirement as only playing music over fixed generic animations, and do not claim an AI/model or audio-analysis pipeline already exists.
@@ -22,7 +24,7 @@ The following are **proposed acceptance/design criteria**, to refine with refere
 
 - Use beat, bar, phrase, section, accent and intensity information to choose and time movement, transitions, formations, entrances and finales. Support tempo/section changes where the chosen track requires them.
 - Give each supported mob a recognizable movement vocabulary that fits its anatomy, proportions and locomotion, with multiple phrases, transitions and combinations. Vary energy, sequence and formation coherently; avoid random flailing, obvious identical loops and tempo-only reskins.
-- Give each major faction distinct phrasing and signature motifs. Cumbias direction remains Mexican cumbia, Phonkistas remains phonk, and Gabberina's retains its established gabber dance/skate identity. Final footwork and substyles require direct reference review.
+- Give each major faction distinct phrasing and signature motifs. Cumbias direction remains Mexican cumbia, Phonkistas remains phonk, and Gabberina's combines the owner-specified jumpstyle, gabber and hardtekk dance/skate identity. Final footwork and substyles require direct reference review.
 - Test planted feet or appropriate species contact, weight transfer, balance, joint limits, root motion, terrain contact and blending into skating, turns, grinds, airborne moves, stopping and recovery. Nonhuman rigs need appropriate species-specific solutions rather than forced humanoid retargeting.
 - Make entrances build anticipation, deliver a synchronized reveal and flow into a playable escalating challenge and finale. Keep clear counterplay, readable hazards, player agency and short/skip options for repeat encounters.
 - Use a server-authoritative musical timeline and stable seed/event state where appropriate so clients agree on significant choreography choices, score timing, formation changes and boss identity. Test late join, reconnect, lag, pause/seek/cancel and track handoff rather than assuming local audio clocks stay synchronized.
@@ -66,9 +68,11 @@ For new entries, record stable reference ID; faction; mob or general scope; owne
 
 Prior music/video references remain on [Cumbias](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War), [Phonkistas](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [Gabberina's](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign). They are not discarded or treated as newly reviewed.
 
-### Gabberina intended song reference
+### Gabberina intended song references
 
 **GAB-MUSIC-002 · Gabberina's / general / intended song:** [I Need Your Lovin' (Like The Sunshine), Danny Ores](https://open.spotify.com/track/2tvhfItMoRiHmo9QuCnKem?si=c24fd0e2909843d7). The owner explicitly added this as a song reference to be used for Gabberina's. Spotify's public page was checked on October 12, 2026 UTC and identifies Danny Ores, 2025, duration 2:43. Audio, beat/bar/phrase structure and choreography timing have not been analyzed. Preserve the earlier G.A.B.B.E.R. reference and other supplied music/video references.
+
+**GAB-MUSIC-003 · Gabberina's / general / intended song:** [Hardtekk Tutorial, Ski Aggu, DJ TÖRKE and Mr. Polska](https://open.spotify.com/track/26jLDg6jw9KEOQlyh4IybJ?si=16465eeb535b4a65). Owner-selected Gabberina reference, added alongside the earlier tracks. Spotify's public page was checked on October 12, 2026 UTC: 2026, duration 2:44. No listening, beat analysis or detailed choreography inference is claimed.
 
 Planned use must be resolved through an authorized audio source and the permissions needed for the actual implementation. This selection is not evidence of a license, permission to extract Spotify audio, or completed in-game playback.
 
@@ -86,7 +90,7 @@ Preserve the existing no-cap / no-regression / startup-performance direction. Do
 - [ ] Define all-mob coverage and an extendable faction × mob × rig × style matrix, including optional-provider and missing-adapter behavior.
 - [ ] Select and document the music-to-choreography approach, timing metadata, authoring/generation pipeline and provenance boundaries.
 - [ ] Prototype multiple coherent dance phrases and combinations per mob; prove music changes meaningfully affect choreography and transitions.
-- [ ] Build distinct exceptional Cumbias, Phonkistas and Gabberina signature dance/skate sets with entrance, playable escalation and finale.
+- [ ] Build distinct exceptional Cumbias, Phonkistas and Gabberina signature dance/skate sets with entrance, playable escalation and finale; Gabberina combines jumpstyle, gabber and hardtekk. Review both newly selected Gabberina songs alongside the earlier references.
 - [ ] Prototype Gabberina-controlled horse gang → original Hakken Horse human boss; verify source horses remain intact.
 - [ ] Extend ownership-aware human boss profiles across the supported mob/faction matrix, with explicit neutral, player, rival, contested and recapture behavior.
 - [ ] Test full takeover strips powers, stale ownership cannot select an obsolete boss, post-event surprises preserve normal rewards, multi-rival arbitration is clean and independent defeat persists.

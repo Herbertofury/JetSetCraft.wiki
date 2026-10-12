@@ -10,8 +10,10 @@ High-priority owner requirement: every mob needs amazing music-generated/driven 
 
 See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
 
+**Owner clarification:** Gabberina's music and dance identity is a mix of **jumpstyle, gabber and hardtekk**. Treat this blend as explicit creative direction. Exact proportions, song sequencing and movement combinations remain design decisions; do not reduce the crew to a gabber-only style.
+
 ## The fantasy
-**Gabberina's** are an exclusive crew of human adult women: extraordinarily stylish elite skaters and dancers, gabber-inspired clothing, an intense gabber soundtrack, and seamless **gabber dancing while skating**. They are boss-level competitors, challenging through mastery, choreography and surprising combinations rather than inflated numbers alone.
+**Gabberina's** are an exclusive crew of human adult women: extraordinarily stylish elite skaters and dancers, gabber-inspired clothing, an intense jumpstyle/gabber/hardtekk soundtrack, and seamless **dancing across that blend while skating**. They are boss-level competitors, challenging through mastery, choreography and surprising combinations rather than inflated numbers alone.
 
 They should be fun, fierce, replayable and spectacular. Their entrance, music intro and challenges should aim to give players goosebumps. The same emotional quality target applies to **every mob gang**, with Gabberina's receiving the standout treatment.
 
@@ -99,13 +101,16 @@ Create original characters, outfits, choreography and assets. Use original or pr
 
 Audiovisual references still require direct review during design; this page does not claim they were independently analyzed.
 
-### Gabberina intended song reference
+### Gabberina intended song references
 
 **GAB-MUSIC-002 · Gabberina's / general / intended song:** [I Need Your Lovin' (Like The Sunshine), Danny Ores](https://open.spotify.com/track/2tvhfItMoRiHmo9QuCnKem?si=c24fd0e2909843d7). The owner explicitly added this as a song reference to be used for Gabberina's. Spotify's public page was checked on October 12, 2026 UTC and identifies Danny Ores, 2025, duration 2:43. Audio, beat/bar/phrase structure and choreography timing have not been analyzed. Preserve the earlier G.A.B.B.E.R. reference and other supplied music/video references.
+
+**GAB-MUSIC-003 · Gabberina's / general / intended song:** [Hardtekk Tutorial, Ski Aggu, DJ TÖRKE and Mr. Polska](https://open.spotify.com/track/26jLDg6jw9KEOQlyh4IybJ?si=16465eeb535b4a65). Owner-selected Gabberina reference, added alongside the earlier tracks. Spotify's public page was checked on October 12, 2026 UTC: 2026, duration 2:44. No listening, beat analysis or detailed choreography inference is claimed.
 
 Planned use must be resolved through an authorized audio source and the permissions needed for the actual implementation. This selection is not evidence of a license, permission to extract Spotify audio, or completed in-game playback.
 
 ## Implementation to-do and acceptance gates
+- [ ] Realize the owner-specified jumpstyle, gabber and hardtekk blend in the music-driven signature choreography; review I Need Your Lovin' (Like The Sunshine) and Hardtekk Tutorial alongside earlier references, resolve authorized audio sourcing/rights, and document beat/phrase observations only after direct review.
 - [ ] Reconcile this design with existing gang, territory, posse, movement and provider architecture.
 - [ ] Finalize roster, identities, outfits, ability kits, capture rules, progression, rewards and final-defeat conditions.
 - [ ] Build a mob-ability compatibility matrix with provenance, API boundaries, fallback behavior and safe combinations.

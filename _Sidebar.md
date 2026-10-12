@@ -9,6 +9,7 @@
 **[✨ Feature Overview](Feature-Overview)**
 
 ### 🎮 Ride & Flow
+- [🏁 Terrain-Aware Circuits & Boss Arenas](Terrain‐Aware-Event-Circuits-and-Boss-Arenas)
 - [🎛️ Controls](Controls)
 - [🛼 Ride Styles](Ride-Styles)
 - [⚡ Tricks, Combos & Flow](Tricks-Combos-and-Flow)

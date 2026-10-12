@@ -84,7 +84,7 @@ This requirement expands the shared [Gang Wars master specification](https://git
 
 ## Extendable owner reference register
 
-**Review status:** all five original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All five video entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
+**Review status:** all six original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All six video entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
 
 | Reference ID | Faction / mob / style key | Original owner URL | Owner-supplied purpose | Review and observations |
 | --- | --- | --- | --- | --- |
@@ -93,6 +93,8 @@ This requirement expands the shared [Gang Wars master specification](https://git
 | CUM-DANCE-003 | Cumbias / general / cumbia dance reference | https://www.tiktok.com/@lachina1451/video/7678164832519982357?is_from_webapp=1&sender_device=pc | Desired Cumbias dance inspiration | Pending; no visual observations |
 | CUM-DANCE-004 | Cumbias / general / choreography reference | https://www.tiktok.com/@luxurychoreograph/video/7695485710962380046 | Additional desired Cumbias dance inspiration supplied with solo-to-crew system request | Pending; no visual observations |
 | GAB-HORSE-001 | Gabberina's / horse / Hakken Horse concept | https://www.tiktok.com/@twi68536/video/7695409049591876878?is_from_webapp=1&sender_device=pc | Human gang leader dressed as a horse; music-generated mob-themed boss example | Pending; description comes from owner, not independent viewing |
+
+| GAB-DANCE-001 | Gabberina's / general / gabber dance reference | https://www.tiktok.com/@hardcoresanni/video/7686213149325921568 | Additional owner-supplied gabber dance inspiration for Gabberina's | Pending; no visual/audio observations |
 
 For new entries, record stable reference ID; faction; mob or general scope; owner-requested style/purpose; original URL; review status/date; reviewer; observed timestamps and factual motion/music notes only after viewing; possible original adaptation; provenance/rights status; related design/issue. Preserve unavailable links so the owner can provide an accessible reference later. Deduplicate exact repeats without dropping distinct clips or owner annotations.
 

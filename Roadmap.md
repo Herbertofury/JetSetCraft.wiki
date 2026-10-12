@@ -2,6 +2,17 @@
 
 JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in the README and changelog. Everything below is possible post-v0.3 direction, not a promise that the feature already exists.
 
+
+## Owner-approved expansion: terrain-aware circuits and flagship night events
+
+Full researched architecture and primary sources: [Terrain-Aware Event Circuits and Boss Arenas](Terrain‐Aware-Event-Circuits-and-Boss-Arenas). Actionable implementation and test backlog: [issue #32](https://github.com/Herbertofury/JetSetCraft/issues/32). This is research/design, not implemented gameplay.
+
+- [ ] Build non-destructive live-world course overlays fitted to real biome/terrain for gang races, tag-area battles, platforms, tricks and branching traversal. Validate actual movement and multi-racer fairness; no source-region replacement/rollback.
+- [ ] Prototype real temporary collision separately from visuals, safe boss-room teleport/return, new opt-in underwater skating and complete cancellation/unload/crash recovery. Preserve source mobs, normal vanilla behavior outside events, no forced chunks and current safety budgets.
+- [ ] Deliver the flagship nighttime quality goal: as fun and goosebump-inducing as the best rave ever on Earth, with coherent music-synced lights/lasers and player/rival combo-reactive crew spectacle; reduced-flash/readability and complete transient cleanup are required.
+- [ ] Integrate stylish title/artist reveals, in-game radio, capability-scoped authorized Spotify support and reputation-unlocked mob music/dance choices through the [shared music specification](Music‐Driven-Dances-and-Mob‐Themed-Bosses) and [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Final API capabilities and new perk thresholds need qualification.
+- [ ] Preserve the extendable [Hardtekkas track register](Hardtekkas#owner-music-reference-register) and its per-entry review status.
+
 ## Major requirement: music-driven dances and themed bosses
 
 High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas, Gabberina's and Hardtekkas each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.

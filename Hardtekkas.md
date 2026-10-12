@@ -33,7 +33,6 @@ Existing naming safeguards apply:
 | --- | --- | --- | --- |
 | HARD-MUSIC-001 | [Drucktherapie](https://open.spotify.com/track/5t2MaaBqEwu7P1RSAUv89Q?si=14a3ff4f0f704745) | HRDSND, resonant.live; 2026; 2:45 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 | HARD-MUSIC-002 | [Wake Up](https://open.spotify.com/track/64z5X73349aabORkEdkLau?si=25fe4b1966ab4b48) | Dr.Sheppat; 2025; 3:38 | Spotify page metadata verified; audio and beat/phrase analysis pending |
-
 | HARD-MUSIC-003 | [Break It Down](https://open.spotify.com/track/5Db0K6UhL9e3ywaSCMgTBc?si=abd168dd262240bc) | Greb Levah; 2026; 2:47 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.

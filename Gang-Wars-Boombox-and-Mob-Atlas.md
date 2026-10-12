@@ -16,7 +16,7 @@
 
 The owner selected **[Krumpaz](Krumpaz)** for krump and **[Footworkas](Footworkas)** for Chicago footwork. They join Gabberina's, Cumbias, Phonkistas and Hardtekkas; this six-crew roster supersedes earlier four-rival expansion counts without deleting prior identities or requirements. [Implementation and music-audition backlog #33](https://github.com/Herbertofury/JetSetCraft/issues/33).
 
-The new pages contain six Krumpaz and seven Footworkas researched listening candidates. These are recommendations awaiting audition/selection, not owner-approved production tracks. Shared control/power removal, independent defeats, surprise arbitration, choreography, music/rave, customization and safe-course systems must support all six. Final rosters and new unlock thresholds remain open; no implementation claimed.
+The new pages contain six Krumpaz and seven Footworkas researched listening candidates. Current owner-selection and review statuses are maintained on each faction page; reference approval is distinct from production licensing and implemented playback. Shared control/power removal, independent defeats, surprise arbitration, choreography, music/rave, customization and safe-course systems must support all six. Final rosters and new unlock thresholds remain open; no implementation claimed.
 
 ## Owner-approved expansion: terrain-aware circuits and flagship night events
 

@@ -2,6 +2,17 @@
 
 JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in the README and changelog. Everything below is possible post-v0.3 direction, not a promise that the feature already exists.
 
+## Major requirement: music-driven dances and themed bosses
+
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+
+See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
+
+- [ ] Deliver meaningful music-generated dance variety for every mob and exceptional Cumbias, Phonkistas and Gabberina signature performances.
+- [ ] Build ownership-aware mob-themed human bosses, beginning with Gabberina-controlled horses / Hakken Horse, while preserving the source mobs.
+- [ ] Review the growing video/song register, including the owner-selected Danny Ores Gabberina track; define generation, rig adaptation and synchronization before implementation.
+- [ ] Verify campaign invariants, native single/multiplayer quality, accessibility, rights provenance and performance/startup with no regressions or arbitrary coverage caps.
+
 ## Possible later work
 
 1. Expand live modpack compatibility coverage across more creature models, head providers, dimensions, combat systems, and rail ecosystems.

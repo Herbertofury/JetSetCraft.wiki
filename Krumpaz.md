@@ -47,7 +47,23 @@ Native acceptance tests must cover:
 - Multiplayer lag, late joins, cleanup, missing assets and offline fallback.
 - Frame/tick stability, memory and startup comparisons, with no feature loss, arbitrary participation caps or performance regressions.
 
-## Curated listening references — audition candidates
+## Current 2026 preview shortlist
+
+The owner requested fresher krump choices and accepts direct Spotify or Bandcamp preview pages. These six artist-owned Bandcamp track pages and release dates were verified on October 12, 2026. Audio playback was not operated; no listening assessment, beat analysis or guaranteed free playback is claimed. These remain audition candidates awaiting owner selection.
+
+| Artist / track | 2026 release date | Direct track page |
+|---|---|---|
+| MORFMUZIK / MOZARF — FREEZER MURDER @ EBS | September 22 | [Bandcamp](https://morfmuziik.bandcamp.com/track/freezer-murder-ebs) |
+| TightEyex — Another Facebusta (R&BVCK) | September 2 | [Bandcamp](https://tighteyex.bandcamp.com/track/another-facebusta-r-bvck) |
+| IRONFIST — Time Out | July 30 | [Bandcamp](https://ironfist-1.bandcamp.com/track/time-out) |
+| Hbeatz — 2 STREET | July 27 | [Bandcamp](https://hbeatz.bandcamp.com/track/2-street) |
+| OXY — BUCKWITME | July 12 | [Bandcamp](https://theagentofkrump.bandcamp.com/track/buckwitme-prod-by-oxy) |
+| Bteck — WYLD OUT | June 12 | [Bandcamp](https://bteck.bandcamp.com/track/wyld-out) |
+
+## Earlier shortlist — unselected background
+
+The owner declined the earlier batch in favor of stronger current options. Retained below for research history, not as selected soundtrack references.
+
 
 These are researched recommendations, not owner-selected production tracks. Titles, artists and source links were checked; no audio audition or timing analysis was performed. Suggested uses are creative proposals.
 

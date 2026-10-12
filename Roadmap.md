@@ -4,17 +4,40 @@ JetSetCraft `0.3.0` is the completed Forge 1.20.1 release surface documented in 
 
 ## Major requirement: music-driven dances and themed bosses
 
-High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas, Gabberina's and Hardtekkas each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
 
 **Shared choreography scope:** players and enemies can emote solo, have teammates join synchronized crew routines, and go gang-versus-gang head-to-head both while skating and while dancing on foot. Preserve music-generated variety, player agency, safe moving formations, multiplayer timing and the no-content/no-population-cap performance direction. Join/leave timing, formations and interruption details are proposed design criteria in the linked canonical specification. Gabberina's explicit music/dance blend is jumpstyle, gabber and hardtekk; both newly selected songs are preserved in its reference register.
 
 See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
 
 - [ ] Build the shared player/enemy solo-to-crew and rival head-to-head choreography system for skating and on-foot dance; verify voluntary joining/leaving, continuity, formations and multiplayer behavior.
-- [ ] Deliver meaningful music-generated dance variety for every mob and exceptional Cumbias, Phonkistas and Gabberina signature performances.
+- [ ] Deliver meaningful music-generated dance variety for every mob and exceptional Cumbias, Phonkistas, Gabberina and Hardtekkas signature performances.
 - [ ] Build ownership-aware mob-themed human bosses, beginning with Gabberina-controlled horses / Hakken Horse, while preserving the source mobs.
 - [ ] Review the growing video/song register, including the owner-selected Danny Ores Gabberina track; define generation, rig adaptation and synchronization before implementation.
 - [ ] Verify campaign invariants, native single/multiplayer quality, accessibility, rights provenance and performance/startup with no regressions or arbitrary coverage caps.
+
+## Major requirement: reactive fights, trick chains and combo payoffs
+
+**Owner goal:** Killer Instinct-level music integration for fights and chained tricks, including the excitement of the “ULTRAAAAA COMBO” example and music responding to hits. Build JetSetCraft's own reactive musical identity and memorable original announcer-style payoffs. This is a quality/inspiration target, not a claim about Killer Instinct's implementation or a shipped JetSetCraft feature.
+
+Full [reactive-music design and acceptance backlog](Music‐Driven-Dances-and-Mob‐Themed-Bosses#major-requirement-reactive-fight-trick-chain-and-combo-music) is tracked in [shared issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30).
+
+- [ ] Prototype immediate confirmed-hit/trick/landing feedback plus coherent phrase-aware musical escalation, combo peaks, breaks and recovery. Never delay controls, hit registration or physics to quantize music.
+- [ ] Reconcile existing Flow/combat/trick scoring, faction sonic identity, solo/crew choreography, multiplayer authority and significant musical timing.
+- [ ] Create original/commissioned or appropriately licensed musical layers and announcer identity; no copied Killer Instinct recordings or voices.
+- [ ] Verify clean mixing and event arbitration, separate music/effects/announcer controls, muted visual equivalents, interruption cleanup and native single/multiplayer playtests.
+- [ ] Profile audio, event/network cost, memory, startup and loading without capability loss, arbitrary content/participation caps or regressions; attach exact-build evidence before completion claims.
+
+## Owner-approved fourth rival: Hardtekkas
+
+**Hardtekkas** is the separate hardtekk rival alongside Gabberina's, Cumbias and Phonkistas. **Tekkistas** is the owner-approved optional name at the appropriate reputation/good-standing level. Use existing configured Friendly → Crew Naming Rights, stable faction identity, personal aliases by default in multiplayer, authorized shared aliases and canonical reset. Numeric thresholds and any extra unlock/rank-loss semantics remain unresolved. Full [Hardtekkas design, all three music references and acceptance checklist](Hardtekkas) · [Issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31).
+
+- [ ] Resolve reputation/naming UX and permissions without replacing the faction, resetting progress or reviving defeated rivals.
+- [ ] Review Drucktherapie, Wake Up and Break It Down; develop original Hardtekkas art/music, exceptional music-driven choreography, signature challenges and ownership-aware mob-themed human bosses.
+- [ ] Extend control/power removal, surprise-event arbitration and independent persistent defeats to all four rivals; integrate shared solo-to-crew/head-to-head and reactive combo music through #30.
+- [ ] Verify native gameplay, saves, multiplayer, accessibility, rights and performance/startup without feature loss or arbitrary caps. Preserve source mobs and existing temporary-event safety.
+
+Gabberina's retains its jumpstyle/gabber/hardtekk blend and Hardtekk Tutorial reference. This update is design/backlog only.
 
 ## Possible later work
 

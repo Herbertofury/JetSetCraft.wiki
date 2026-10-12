@@ -43,6 +43,7 @@ Existing naming safeguards apply:
 | HARD-MUSIC-010 | [Lype](https://open.spotify.com/track/010DykiK7GYq4q5kFeYDfA?si=3f3b06890ac54708) | Supplied preview: Actek, N/CK, E·F·N; 2025; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-011 | [Schall - Greb Levah Remix](https://open.spotify.com/track/0tTMUkllkfn8vOVdlN4TRX?si=f61c59e7d98f4df7) | Supplied preview: Thomas Schumacher, Greb Levah; 2025; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-012 | [Reset](https://open.spotify.com/track/5t98tjqaW3gS5QnwLLc323?si=bbf0f8e228c34fbc) | Supplied preview: Greb Levah; 2024; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
+| HARD-MUSIC-013 | [Anxiety HardTekk](https://open.spotify.com/track/0A3mEVzaMZGnJlxHIHgssJ?si=4490b70f9d80410f) | Supplied preview: HALAT; 2025; direct metadata verification pending | Owner-selected specifically for Nether Hardtekkas events; audio/beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 

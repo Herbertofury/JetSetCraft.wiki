@@ -4,6 +4,12 @@
 
 Tracking: [GitHub issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27) · [All-gang presentation direction](https://github.com/Herbertofury/JetSetCraft/issues/27#issuecomment-6105520015) · [Gang-control campaign](https://github.com/Herbertofury/JetSetCraft/issues/27#issuecomment-6105630795)
 
+## Major requirement: music-driven dances and themed bosses
+
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+
+See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
+
 ## The fantasy
 **Gabberina's** are an exclusive crew of human adult women: extraordinarily stylish elite skaters and dancers, gabber-inspired clothing, an intense gabber soundtrack, and seamless **gabber dancing while skating**. They are boss-level competitors, challenging through mastery, choreography and surprising combinations rather than inflated numbers alone.
 
@@ -92,6 +98,12 @@ Create original characters, outfits, choreography and assets. Use original or pr
 - #gabber #gabberina
 
 Audiovisual references still require direct review during design; this page does not claim they were independently analyzed.
+
+### Gabberina intended song reference
+
+**GAB-MUSIC-002 · Gabberina's / general / intended song:** [I Need Your Lovin' (Like The Sunshine), Danny Ores](https://open.spotify.com/track/2tvhfItMoRiHmo9QuCnKem?si=c24fd0e2909843d7). The owner explicitly added this as a song reference to be used for Gabberina's. Spotify's public page was checked on October 12, 2026 UTC and identifies Danny Ores, 2025, duration 2:43. Audio, beat/bar/phrase structure and choreography timing have not been analyzed. Preserve the earlier G.A.B.B.E.R. reference and other supplied music/video references.
+
+Planned use must be resolved through an authorized audio source and the permissions needed for the actual implementation. This selection is not evidence of a license, permission to extract Spotify audio, or completed in-game playback.
 
 ## Implementation to-do and acceptance gates
 - [ ] Reconcile this design with existing gang, territory, posse, movement and provider architecture.

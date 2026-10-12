@@ -8,7 +8,7 @@
 
 - Create a separate hardtekk gang named **Hardtekkas**, alongside Gabberina's, Cumbias and Phonkistas.
 - **Tekkistas** is an optional name unlocked once the player reaches the appropriate reputation/good-standing level. It is not an automatic or irreversible faction replacement.
-- Begin the music reference collection with Drucktherapie and Wake Up below; the owner subsequently added Break It Down and five more references, retained below.
+- Begin the music reference collection with Drucktherapie and Wake Up below; the owner subsequently added Break It Down and six more references, retained below.
 - Carry the established major requirements into this crew: exceptional music-generated/driven dance variety, distinctive skating and on-foot performance, ownership-aware mob-themed bosses, and shared player/enemy solo-to-crew and rival head-to-head choreography.
 
 The new faction does **not** remove hardtekk from Gabberina's. Their explicit jumpstyle + gabber + hardtekk blend, **Hardtekk Tutorial**, and all earlier music/video references remain part of their design.
@@ -39,6 +39,7 @@ Existing naming safeguards apply:
 | HARD-MUSIC-006 | [Sonntagskorg](https://open.spotify.com/track/3zGlEcWaOjQ9vmX99x4Oo5?si=036abd1eaa08413a) | Supplied preview: Wolli, 2024; direct metadata verification pending | Audio/beat/phrase analysis pending |
 | HARD-MUSIC-007 | [Norti im Keller](https://open.spotify.com/track/4t9FZVEFlMaqwf6pHBgVXa?si=03a7f551a4924100) | Supplied preview: HRDSND and NorTekk, 2025; direct metadata verification pending | Audio/beat/phrase analysis pending |
 | HARD-MUSIC-008 | [die stimmen gewinnen langsam - super slowed](https://open.spotify.com/track/7CjmcalrGQc5maOr8MdXKx?si=3ceea751739a4cf8) | Supplied preview: Römi, 2026; direct metadata verification pending | Audio/beat/phrase analysis pending |
+| HARD-MUSIC-009 | [Ich.. Eh.. Oh.. Tschuldigung](https://open.spotify.com/track/2a3adP1A91p4xpCPk8Bpae?si=8e5e4c6bb01044ba) | Supplied preview: LuuZz, 2022; direct metadata verification pending | Audio/beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 
@@ -79,7 +80,7 @@ All implementation boxes remain open until native exact-build evidence exists.
 
 - [ ] Reconcile existing registry, reputation, Crew Naming Rights, control, event, movement, audio and save architecture; retain stable identity across both names.
 - [ ] Resolve Tekkistas preset/unlock semantics, Friendly threshold configuration, reputation-loss behavior, personal/shared alias permissions and canonical reset UX.
-- [ ] Review all eight references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
+- [ ] Review all nine references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
 - [ ] Finalize original faction art/music direction, roster, dance vocabulary, skating identity and signature challenges.
 - [ ] Extend the faction × source-gang control/power matrix to four rivals; specify partial/contested/full control, recapture and in-flight transitions.
 - [ ] Implement and verify full takeover strips only the relevant rival/source power, with readable source/loadout feedback and persistence.

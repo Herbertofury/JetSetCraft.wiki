@@ -204,3 +204,60 @@ Forge [chunk](https://raw.githubusercontent.com/MinecraftForge/MinecraftForge/1.
 Use [Forge GameTests](https://docs.minecraftforge.net/en/1.20.1/misc/gametest/) for deterministic fixtures, plus dedicated-server/multi-client and process-kill tests. Required matrix: claims/unknown permissions; farms/containers/redstone/fluids; concurrent construction; maximum-speed seams/landings; chunk unload; cancel during every phase; death/mount/disconnect/return; stale/wrong-dimension packets; overlapping sessions; loot/reward duplication; existing underwater equipment/effects; bystander safety; repeated startup/shutdown and extended sessions.
 
 For live worlds, compare event-caused changes against a control simulation, not raw region-file equality while normal time advances. Keep native test evidence, failure cases and performance uncertainty. No production code, Minecraft runtime tests or release certification resulted from this research pass.
+
+
+## Major requirement: replayable skating and gunplay modes
+
+**Owner direction:** give JetSetCraft enough meaningful activities and replayability to avoid the owner’s concern about running out of things to do in skating games. Capture the flag, king of the hill, familiar Halo-style objective/battle modes and escalating enemy-wave survival are explicit requests. Integrate intended TaCZ gunplay with skating and tricks. This records an experience target, not a claim about another game’s commercial performance or a claim that TaCZ integration is already implemented.
+
+### Mode catalogue
+
+| Mode | Skating-first objective and proposed variations |
+|---|---|
+| Capture the flag | Steal and return flags through branching grind, aerial and ground routes; teammate escorts and interceptions. Specify carry/drop/return, scoring, overtime and anti-stall rules. Prototype two-base and neutral-flag variants. |
+| King of the hill | Contest readable control zones with several viable entry/escape lines. Proposed rotating hills keep traversal important; capture progress and contested rules must be clear. |
+| Team battle / free-for-all | TaCZ-enabled combat while skating, grinding, jumping and chaining tricks; movement mastery, aim and route choice all matter. Clear score/time limits, safe spawns and anti-camping layouts. |
+| Territories / domination | Control several distributed objectives, creating decisions between defending, rotating, tagging and intercepting. |
+| Moving-object possession | A proposed Oddball-style carrier/escort objective with explicit carrier restrictions, drop/recovery and anti-hide rules. |
+| Elimination / limited lives | Proposed round-based high-stakes variants with short rounds, useful spectator flow and fair resets. |
+| Infection / chase | Proposed asymmetric pursuer-versus-survivor rounds; readable role changes and mobility-balanced escape routes. |
+| Race / checkpoint rally / tag rush | Retain pure movement and graffiti-focused modes alongside combat: gang races, time trials, relay variants and competition over taggable areas. |
+| Survival / onslaught | Fight pursuing enemy waves while skating and performing tricks; growing pressure, speed and encounter complexity with solo and cooperative play as design targets. |
+
+Beyond the explicitly requested CTF, hill and survival modes, these are proposed familiar-mode interpretations to validate, not a locked shipping catalogue. Prefer mechanically distinct objectives over many near-identical labels. All major gangs should contribute distinct opponents, styles and encounter variations through shared systems.
+
+### Survival: escalating speed, pursuit and mastery
+
+The explicit fantasy is enemies trying to catch and kill the player while the player skates, tricks and shoots through increasingly intense waves. Build an encounter director around routes, flanks, readable attack windows and recovery space. Escalate enemy composition, coordination, pursuit pace, moving objectives and occasional elite/boss waves rather than relying only on health inflation or unlimited spawning.
+
+Make speed escalation legible and movement-tested. Introduce higher-speed routes and pressure progressively; do not silently overwrite player controls, momentum, weapon behavior or impose impossible AI acceleration/teleport catch-up. Exact speed scaling and whether optional boosts are involved remain design decisions. Always retain achievable exits, landing/braking space and response windows.
+
+Proposed structure: preparation → wave → short resupply/reposition window → tougher wave, with optional endless continuation and clear voluntary extraction. Define ammo/resupply, recovery/revive, failure, rewards and anti-farming. Do not assume specific TaCZ pickup or reload APIs exist. Reward skillful mobility and combat without making a forced trick animation interrupt aiming or dodge input.
+
+### TaCZ integration and competitive rules
+
+- Audit the installed TaCZ version and existing compatibility contract before choosing hooks. Verify shooting, aiming, reloads, recoil, weapon switching, hitboxes and projectile/hitscan behavior across ground skating, grinds, aerial tricks and landings. No integration or native validation is claimed here.
+- Keep gameplay and weapon state server-authoritative with responsive prediction; never delay shots or tricks to musical beats. Coordinate confirmed combat/trick chains with the shared music, announcer, lights and crew reactions.
+- Separate event participation and damage from ordinary vanilla bystanders. Live-world gun modes require proven terrain/explosion/fire and bystander protection; otherwise use isolated arenas. Do not globally change weapon or PvP rules outside the event.
+- Explicitly choose normalized event loadouts versus bring-your-own equipment, friendly fire, team balance, respawn, ammo, death/inventory and rewards. Preserve player-owned equipment and prevent reward/resource duplication.
+- Keep non-gun racing/tag/dance modes usable when TaCZ is absent. TaCZ-required modes should clearly declare that dependency and become unavailable with an explanatory fallback rather than silently misbehaving.
+
+### Generation must fit the selected mode
+
+Generate and validate objective topology first: CTF needs balanced bases and multiple return/interception paths; hill needs contest/re-entry space; territories need fair travel costs; survival needs tested spawn approach corridors, escape loops and resupply positions. Avoid unavoidable spawn kills, sightlines straight into respawn zones, unreachable camping ledges and objectives dominated by a single weapon angle.
+
+Use biome-native materials, layered temporary geometry, underwater capability checks and Nether/End all-time rave eligibility already specified here. Safety, claims, cleanup and real collision remain mandatory. Variety comes from objective layouts, faction tactics, course modules, biome mechanics, team roles and optional declared rule modifiers. Seed variation alone is insufficient.
+
+### Mode implementation and acceptance backlog
+
+- [ ] Inspect existing event, gang, movement, damage and TaCZ compatibility systems; document exact versions and supported hooks.
+- [ ] Build a shared mode lifecycle with objectives, teams, joins/leaves, scoring, victory/failure, overtime, rewards and idempotent cleanup.
+- [ ] Prototype and human-playtest CTF, hill and survival end to end before broadening the catalogue.
+- [ ] Validate mode-specific course generation, multi-route fairness, spawn safety, anti-stalling and AI navigation under real skating speeds.
+- [ ] Test TaCZ shooting/aiming/reloading and tricks together across movement states, multiplayer latency and weapon packs; prevent control/animation conflicts.
+- [ ] Test survival escalation, co-op joins/disconnects, ammo exhaustion, extraction, downed players, boss waves and long-session performance.
+- [ ] Define transparent progression/reputation rewards without replacing existing gang-control and independent-defeat rules or incentivizing farming.
+- [ ] Test no terrain/bystander damage, inventory loss/duplication, orphaned objectives or effects across death, cancel, unload, restart and mod absence.
+- [ ] Measure repeat-play enjoyment, objective clarity, meaningful variation and gunplay/skating flow; optimize startup/frame/tick costs without removing capabilities or disguising arbitrary content caps as optimization.
+
+All entries are requirements/proposals until implementation and exact-build native evidence exist.

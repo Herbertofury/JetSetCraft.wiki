@@ -8,7 +8,7 @@
 
 - Create a separate hardtekk gang named **Hardtekkas**, alongside Gabberina's, Cumbias and Phonkistas.
 - **Tekkistas** is an optional name unlocked once the player reaches the appropriate reputation/good-standing level. It is not an automatic or irreversible faction replacement.
-- Begin the music reference collection with Drucktherapie and Wake Up below; the owner subsequently added Break It Down.
+- Begin the music reference collection with Drucktherapie and Wake Up below; the owner subsequently added Break It Down and five more references, retained below.
 - Carry the established major requirements into this crew: exceptional music-generated/driven dance variety, distinctive skating and on-foot performance, ownership-aware mob-themed bosses, and shared player/enemy solo-to-crew and rival head-to-head choreography.
 
 The new faction does **not** remove hardtekk from Gabberina's. Their explicit jumpstyle + gabber + hardtekk blend, **Hardtekk Tutorial**, and all earlier music/video references remain part of their design.
@@ -34,6 +34,11 @@ Existing naming safeguards apply:
 | HARD-MUSIC-001 | [Drucktherapie](https://open.spotify.com/track/5t2MaaBqEwu7P1RSAUv89Q?si=14a3ff4f0f704745) | HRDSND, resonant.live; 2026; 2:45 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 | HARD-MUSIC-002 | [Wake Up](https://open.spotify.com/track/64z5X73349aabORkEdkLau?si=25fe4b1966ab4b48) | Dr.Sheppat; 2025; 3:38 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 | HARD-MUSIC-003 | [Break It Down](https://open.spotify.com/track/5Db0K6UhL9e3ywaSCMgTBc?si=abd168dd262240bc) | Greb Levah; 2026; 2:47 | Spotify page metadata verified; audio and beat/phrase analysis pending |
+| HARD-MUSIC-004 | [DOPPLER](https://open.spotify.com/track/7IMf0h7YFrHlHBShpGuIgU?si=8f91725ff5624356) | ythotkk; public title/artist verified; year and duration not independently verified in this update | Audio/beat/phrase analysis pending |
+| HARD-MUSIC-005 | [Ober Mega Affen Geil](https://open.spotify.com/track/22qDtq7Wr9ERjQZtqtjW7a?si=23f5c497257e4d58) | Supplied preview: Greb Levah and HIGHTKK, 2026; direct metadata verification pending | Audio/beat/phrase analysis pending |
+| HARD-MUSIC-006 | [Sonntagskorg](https://open.spotify.com/track/3zGlEcWaOjQ9vmX99x4Oo5?si=036abd1eaa08413a) | Supplied preview: Wolli, 2024; direct metadata verification pending | Audio/beat/phrase analysis pending |
+| HARD-MUSIC-007 | [Norti im Keller](https://open.spotify.com/track/4t9FZVEFlMaqwf6pHBgVXa?si=03a7f551a4924100) | Supplied preview: HRDSND and NorTekk, 2025; direct metadata verification pending | Audio/beat/phrase analysis pending |
+| HARD-MUSIC-008 | [die stimmen gewinnen langsam - super slowed](https://open.spotify.com/track/7CjmcalrGQc5maOr8MdXKx?si=3ceea751739a4cf8) | Supplied preview: Römi, 2026; direct metadata verification pending | Audio/beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 
@@ -74,7 +79,7 @@ All implementation boxes remain open until native exact-build evidence exists.
 
 - [ ] Reconcile existing registry, reputation, Crew Naming Rights, control, event, movement, audio and save architecture; retain stable identity across both names.
 - [ ] Resolve Tekkistas preset/unlock semantics, Friendly threshold configuration, reputation-loss behavior, personal/shared alias permissions and canonical reset UX.
-- [ ] Review all three references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
+- [ ] Review all eight references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
 - [ ] Finalize original faction art/music direction, roster, dance vocabulary, skating identity and signature challenges.
 - [ ] Extend the faction × source-gang control/power matrix to four rivals; specify partial/contested/full control, recapture and in-flight transitions.
 - [ ] Implement and verify full takeover strips only the relevant rival/source power, with readable source/loadout feedback and persistence.

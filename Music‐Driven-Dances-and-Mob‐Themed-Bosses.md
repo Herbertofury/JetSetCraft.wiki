@@ -304,3 +304,10 @@ The owner selected **[Krumpaz](Krumpaz)** for krump and **[Footworkas](Footworka
 
 The new pages contain six Krumpaz and seven Footworkas researched listening candidates. Current owner-selection and review statuses are maintained on each faction page; reference approval is distinct from production licensing and implemented playback. Shared control/power removal, independent defeats, surprise arbitration, choreography, music/rave, customization and safe-course systems must support all six. Final rosters and new unlock thresholds remain open; no implementation claimed.
 
+
+
+## Nether and End event lighting eligibility
+
+Owner requirement: full rave lights, lasers and music/chain-combo reactions are available throughout active Nether and End courses and boss events regardless of Overworld time. Use dimension/event context, not a night check or local darkness threshold; nearby lava and luminous blocks must not suppress the show. Preserve biome-native palettes, route readability, reduced-flash/no-strobe and brightness controls. Effects remain temporary and session-owned, clearing on event completion/cancellation without modifying world time, weather or real light blocks. Source-themed boss rooms inherit this rule through their event manifest.
+
+See [course presentation and acceptance tests](Terrain‐Aware-Event-Circuits-and-Boss-Arenas#nether-and-end-rave-staging-at-any-time). Design requirement only; native implementation/testing remains open.

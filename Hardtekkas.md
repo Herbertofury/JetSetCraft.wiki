@@ -2,11 +2,13 @@
 
 **Status: owner-approved name and requested fourth rival; design and actionable backlog only. No gameplay implementation or runtime verification is claimed.** Recorded October 12, 2026 UTC.
 
+**Tracking:** [Hardtekkas issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31) · [Shared music/choreography issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30).
+
 ## Explicit owner direction
 
 - Create a separate hardtekk gang named **Hardtekkas**, alongside Gabberina's, Cumbias and Phonkistas.
 - **Tekkistas** is an optional name unlocked once the player reaches the appropriate reputation/good-standing level. It is not an automatic or irreversible faction replacement.
-- Begin the music reference collection with the two owner-selected Spotify tracks below.
+- Begin the music reference collection with Drucktherapie and Wake Up below; the owner subsequently added Break It Down.
 - Carry the established major requirements into this crew: exceptional music-generated/driven dance variety, distinctive skating and on-foot performance, ownership-aware mob-themed bosses, and shared player/enemy solo-to-crew and rival head-to-head choreography.
 
 The new faction does **not** remove hardtekk from Gabberina's. Their explicit jumpstyle + gabber + hardtekk blend, **Hardtekk Tutorial**, and all earlier music/video references remain part of their design.
@@ -31,6 +33,8 @@ Existing naming safeguards apply:
 | --- | --- | --- | --- |
 | HARD-MUSIC-001 | [Drucktherapie](https://open.spotify.com/track/5t2MaaBqEwu7P1RSAUv89Q?si=14a3ff4f0f704745) | HRDSND, resonant.live; 2026; 2:45 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 | HARD-MUSIC-002 | [Wake Up](https://open.spotify.com/track/64z5X73349aabORkEdkLau?si=25fe4b1966ab4b48) | Dr.Sheppat; 2025; 3:38 | Spotify page metadata verified; audio and beat/phrase analysis pending |
+
+| HARD-MUSIC-003 | [Break It Down](https://open.spotify.com/track/5Db0K6UhL9e3ywaSCMgTBc?si=abd168dd262240bc) | Greb Levah; 2026; 2:47 | Spotify page metadata verified; audio and beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 
@@ -71,7 +75,7 @@ All implementation boxes remain open until native exact-build evidence exists.
 
 - [ ] Reconcile existing registry, reputation, Crew Naming Rights, control, event, movement, audio and save architecture; retain stable identity across both names.
 - [ ] Resolve Tekkistas preset/unlock semantics, Friendly threshold configuration, reputation-loss behavior, personal/shared alias permissions and canonical reset UX.
-- [ ] Review both references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
+- [ ] Review all three references directly; record actual timing observations and authorized sourcing/provenance without inferring audio details from metadata.
 - [ ] Finalize original faction art/music direction, roster, dance vocabulary, skating identity and signature challenges.
 - [ ] Extend the faction × source-gang control/power matrix to four rivals; specify partial/contested/full control, recapture and in-flight transitions.
 - [ ] Implement and verify full takeover strips only the relevant rival/source power, with readable source/loadout feedback and persistence.

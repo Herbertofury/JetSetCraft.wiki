@@ -45,6 +45,7 @@ Existing naming safeguards apply:
 | HARD-MUSIC-012 | [Reset](https://open.spotify.com/track/5t98tjqaW3gS5QnwLLc323?si=bbf0f8e228c34fbc) | Supplied preview: Greb Levah; 2024; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 | HARD-MUSIC-013 | [Anxiety HardTekk](https://open.spotify.com/track/0A3mEVzaMZGnJlxHIHgssJ?si=4490b70f9d80410f) | Supplied preview: HALAT; 2025; direct metadata verification pending | Owner-selected specifically for Nether Hardtekkas events; audio/beat/phrase analysis pending |
 | HARD-MUSIC-014 | [Anaboler Lernprozess](https://open.spotify.com/track/6y0upacSGu6XVQhjPNgD4h?si=4f38125981b14071) | Supplied preview: Anabolic Impact; 2024; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
+| HARD-MUSIC-015 | [Ladys On The Dancefloor](https://open.spotify.com/track/2FHyLrv88Gm2IFPlr7LOAl?si=032b50921f6e4929) | Supplied preview: HIGHTKK, Greb Levah; 2026; direct metadata verification pending | Owner-selected; audio/beat/phrase analysis pending |
 
 These are starting references, not a closed soundtrack or proof of in-game playback. No BPM, beat map, instrumentation, drop timing, choreography or detailed audio observations are claimed. Keep the collection extendable and preserve original URLs. Use authorized audio sources and original/commissioned or appropriately licensed assets; links grant no extraction, sampling, training, distribution or performer-likeness rights.
 

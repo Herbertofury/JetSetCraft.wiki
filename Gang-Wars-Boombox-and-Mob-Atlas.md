@@ -14,6 +14,8 @@
 
 High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
 
+**Shared choreography scope:** players and enemies can emote solo, have teammates join synchronized crew routines, and go gang-versus-gang head-to-head both while skating and while dancing on foot. Preserve music-generated variety, player agency, safe moving formations, multiplayer timing and the no-content/no-population-cap performance direction. Join/leave timing, formations and interruption details are proposed design criteria in the linked canonical specification. Gabberina's explicit music/dance blend is jumpstyle, gabber and hardtekk; both newly selected songs are preserved in its reference register.
+
 See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
 
 ## Implemented runtime checkpoint — August 23, 2026

@@ -4,6 +4,12 @@
 
 Tracking: [Phonkistas issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29).
 
+## Major requirement: music-driven dances and themed bosses
+
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+
+See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
+
 ## Identity
 The **Phonkistas** are the phonk-themed major competing gang in JetSetCraft, alongside Gabberina's and the Cumbias. Give them an exceptional, distinctive skating and dance identity, memorable original characters and styling, intense fair challenges, and entrances/music intros that aim for goosebumps.
 

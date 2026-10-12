@@ -2,6 +2,8 @@
 
 **Priority: major, top-level acceptance requirement.** This is owner-requested design and implementation backlog, recorded October 11, 2026 (UTC-06:00). No new choreography, generator, boss, or gameplay implementation is claimed by this documentation update.
 
+**Shared tracking:** [High-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30).
+
 ## Required experience
 
 1. **Every mob gets amazing, music-driven dances with fun, meaningful variety.** The music must generate or drive the choreography, with memorable entrances, dances and challenge moments that aim to give players goosebumps. A single repeating generic loop or the same routine recolored across mobs does not meet the brief.
@@ -51,7 +53,7 @@ This requirement expands the shared [Gang Wars master specification](https://git
 
 ## Extendable owner reference register
 
-**Review status:** all four original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
+**Review status:** all four original video URLs were attempted read-only on October 12, 2026 UTC. The retrieval tool reported each inaccessible. No clip was watched or analyzed. All four video entries remain **pending visual/audio review**; no timestamps, footwork, tempo, costume detail or music identity is inferred from the URLs.
 
 | Reference ID | Faction / mob / style key | Original owner URL | Owner-supplied purpose | Review and observations |
 | --- | --- | --- | --- | --- |
@@ -63,6 +65,12 @@ This requirement expands the shared [Gang Wars master specification](https://git
 For new entries, record stable reference ID; faction; mob or general scope; owner-requested style/purpose; original URL; review status/date; reviewer; observed timestamps and factual motion/music notes only after viewing; possible original adaptation; provenance/rights status; related design/issue. Preserve unavailable links so the owner can provide an accessible reference later. Deduplicate exact repeats without dropping distinct clips or owner annotations.
 
 Prior music/video references remain on [Cumbias](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War), [Phonkistas](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [Gabberina's](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign). They are not discarded or treated as newly reviewed.
+
+### Gabberina intended song reference
+
+**GAB-MUSIC-002 · Gabberina's / general / intended song:** [I Need Your Lovin' (Like The Sunshine), Danny Ores](https://open.spotify.com/track/2tvhfItMoRiHmo9QuCnKem?si=c24fd0e2909843d7). The owner explicitly added this as a song reference to be used for Gabberina's. Spotify's public page was checked on October 12, 2026 UTC and identifies Danny Ores, 2025, duration 2:43. Audio, beat/bar/phrase structure and choreography timing have not been analyzed. Preserve the earlier G.A.B.B.E.R. reference and other supplied music/video references.
+
+Planned use must be resolved through an authorized audio source and the permissions needed for the actual implementation. This selection is not evidence of a license, permission to extract Spotify audio, or completed in-game playback.
 
 ## Rights, accessibility and performance
 

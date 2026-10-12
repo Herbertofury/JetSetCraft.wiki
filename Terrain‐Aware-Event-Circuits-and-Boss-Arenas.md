@@ -261,3 +261,35 @@ Use biome-native materials, layered temporary geometry, underwater capability ch
 - [ ] Measure repeat-play enjoyment, objective clarity, meaningful variation and gunplay/skating flow; optimize startup/frame/tick costs without removing capabilities or disguising arbitrary content caps as optimization.
 
 All entries are requirements/proposals until implementation and exact-build native evidence exist.
+
+
+## Runner and crate-collecting platformer modes
+
+**Explicit owner direction:** add modes inspired by Temple Run and Subway Surfers, plus Crash Bandicoot-style platforming that combines destroying boxes and collecting a substantial amount of coins. Adapt these ideas into original JetSetCraft skating challenges, alongside the other objective and combat modes. No copied characters, levels or assets are implied.
+
+### Runner challenges
+
+- Design readable sequences of dodges, jumps, low-clearance maneuvers, rail transfers, branching paths and collectible trails. Movement stays responsive and uses tested JetSetCraft controller capabilities; unsupported actions need implementation before modules can require them.
+- Offer finite authored/generated challenge runs and a proposed endless variant with increasing pace, obstacle combinations and risk/reward routes. Lane-guided movement or automatic forward travel may be opt-in mode rules, not a global change to free skating.
+- Telegraph obstacles far enough ahead for actual speed, camera and network conditions. Validate complete sequences, safe landing/dismount space and routes through every required obstacle; never generate unavoidable failure to end a run.
+- Coin trails should teach a useful line or advertise a deliberate optional risk. Trick multipliers, rival ghost runs and chase pressure are proposed variations, not substitutes for a clear finish/distance goal.
+
+### Crate and coin platforming
+
+- Build courses around jumping, grinding, precision landings, breakable **event-owned crates**, coin collection and satisfying finish goals. Include optional secret routes, bonus rooms and harder completion objectives as proposed replay variations.
+- Clearly distinguish the normal completion target from optional all-crates/all-coins mastery. A required coin quota must be achievable on validated routes; show progress and what remains. Exact quotas and reward tiers are configurable design decisions, not invented fixed numbers.
+- Give crates readable interactions: validated contact/trick/melee actions, with TaCZ shooting only in a mode that explicitly supports it. Distinguish bonus, hazard and ordinary crates visually and through fair telegraphs; do not turn arbitrary world chests or blocks into targets.
+- Coins and destroyed-crate state use stable event IDs and server-authoritative once-only credit. Decide personal versus shared/team collections explicitly; prevent duplicate credit after respawn, reconnect or simultaneous hits. Use event score/collectibles by default, not uncontrolled vanilla-item drops or assumed permanent currency.
+- Design checkpoints, retries and missed-collectible recovery so a failed jump does not require needless repetition; higher-stakes variants can declare stricter rules. Preserve inventory and normal survival state.
+
+### Shared generation and acceptance
+
+Use the existing layered, biome-material-aware course system: ice lines, warped/crimson rails, cave routes and ocean stages only when their movement requirements are implemented and tested. Nether/End events retain always-eligible rave staging. Crates, coins, hazards and lighting clear with the event and must never damage or harvest the source world.
+
+- [ ] Prototype one finite runner and one crate/coin platform stage with complete scoring, finish/failure, checkpoint/retry and cleanup loops.
+- [ ] Verify coin quotas and crate objectives remain achievable; optional branches reconnect and required collectibles cannot spawn inside blocked geometry.
+- [ ] Test increasing-speed reaction windows, swept collision/collection, camera readability, multiplayer authority and accessibility.
+- [ ] Test missing/duplicate collectibles, simultaneous collection/destruction, disconnects, checkpoint resets, unload and crash recovery.
+- [ ] Human-playtest flow, variety, satisfying crate feedback, collectible placement and meaningful mastery; profile generation/render/tick/startup costs without feature regression.
+
+These are recorded requirements and design proposals; implementation and native tests remain pending.

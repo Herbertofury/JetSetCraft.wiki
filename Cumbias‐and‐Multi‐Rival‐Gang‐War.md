@@ -23,7 +23,11 @@ The existing quality direction applies: entrances, musical reveals and playable 
 
 ### Owner dance-video collection
 
-The owner supplied three Cumbias dance videos, tracked as **CUM-DANCE-001**, **CUM-DANCE-002** and **CUM-DANCE-003** in the [extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses). All original URLs are preserved there; each was attempted read-only and remains pending visual/audio review. No footwork or music observations are claimed from inaccessible clips. Add future references by faction/mob/style while preserving the earlier Spotify references below.
+Latest addition: https://www.tiktok.com/@luxurychoreograph/video/7695485710962380046 . Visual/audio review remains pending after read-only retrieval failed.
+
+**Shared choreography requirement:** players and enemies can emote/dance solo, have teammates join synchronized crew choreography, and perform gang-versus-gang head-to-head routines both while skating and while dancing normally on foot. Preserve the music-generated/driven direction. The [canonical system specification](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30) hold the proposed join/leave, formation, input-agency, interruption, multiplayer and performance criteria. No implementation is claimed.
+
+The owner supplied four Cumbias dance videos, tracked as **CUM-DANCE-001**, **CUM-DANCE-002**, **CUM-DANCE-003** and **CUM-DANCE-004** in the [extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses). All original URLs are preserved there; each was attempted read-only and remains pending visual/audio review. No footwork or music observations are claimed from inaccessible clips. Add future references by faction/mob/style while preserving the earlier Spotify references below.
 
 ## Owner music references
 - [Sin Miedo — MUNDIAL DE LOS TECLADISTAS: Luciano Creiner vs Luvi (Octavos De Final)](https://open.spotify.com/track/6VUMSxWQiL6Sj5zbl9nzBX?si=6dd0b78b44b24991)

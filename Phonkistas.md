@@ -6,7 +6,7 @@ Tracking: [Phonkistas issue #29](https://github.com/Herbertofury/JetSetCraft/iss
 
 ## Major requirement: music-driven dances and themed bosses
 
-High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas, Gabberina's and Hardtekkas each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
 
 See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
 
@@ -32,7 +32,7 @@ These are proposed design explorations, not completed mechanics or audio observa
 ## Shared gang-war campaign integration
 Apply the established rival framework consistently while preserving each crew's identity:
 
-1. Player, Gabberina's, Cumbias and Phonkistas compete for influence/control of normal mob gangs.
+1. Player, Gabberina's, Cumbias, Phonkistas and Hardtekkas compete for influence/control of normal mob gangs.
 2. Source-gang control feeds readable, mixed mob-inspired ability kits. Finalize the exact mappings and compatibility before implementation.
 3. **Full player takeover removes the corresponding borrowed ability from the affected rival**, giving strategic choices that break dangerous combinations. Track each rival independently; partial/contested influence and recapture restoration need explicit rules.
 4. After a normal mob event is defeated/completed, an eligible rival retaining some control of that source gang may make a dramatic surprise entrance and begin a separate challenge. Preserve the normal result/rewards first.
@@ -66,3 +66,9 @@ Plan the full anticipation → reveal → music handoff → challenge → escala
 - [ ] Attach native evidence before checking implementation tasks or changing release claims.
 
 Related designs: [Gabberina's](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign) · [Cumbias](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War) · [Gang Wars master specification](Gang-Wars-Boombox-and-Mob-Atlas) · [Roadmap](Roadmap).
+
+## Four-rival campaign and reactive music update
+
+[Hardtekkas](Hardtekkas) is now the fourth major rival, with reputation-unlocked **Tekkistas** as an optional name, tracked in [issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31). The [multi-rival campaign](Cumbias‐and‐Multi‐Rival‐Gang‐War) must reconcile all four crews' control, source-power removal, ownership-aware bosses, surprise arbitration and independent persistent defeats. Gabberina's keeps its explicit jumpstyle/gabber/hardtekk blend and Hardtekk Tutorial reference.
+
+The owner's major [reactive fight/trick-chain music and combo payoff goal](Music‐Driven-Dances-and-Mob‐Themed-Bosses#major-requirement-reactive-fight-trick-chain-and-combo-music) is tracked with solo/crew choreography in [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Apply the Killer Instinct-inspired level of musical interaction through original faction-specific audio, responsive combat/trick-chain feedback and memorable announcer-style payoffs; never delay controls/hits to match music, copy reference recordings, or introduce arbitrary feature/participation caps. Proposed technical criteria and tests live in the canonical specification. Design/backlog only.

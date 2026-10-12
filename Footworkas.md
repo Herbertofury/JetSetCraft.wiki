@@ -10,7 +10,7 @@ Footworkas should make close battles feel like rhythmic conversations: intricate
 
 Chicago footwork is a specific Black dance and music culture with a strong battle tradition. [The Era's own account](https://www.theerafootworkcollective.com/about-chicago-footwork) describes its combination-based development, foundations such as Erk N Jerkz and the familiar 160 BPM relationship between music and movement. Connected juke traditions deserve their own context; Chicago footwork should also remain distinct from Detroit jit and generic fast stepping.
 
-Develop choreography with credited practitioners and preserve individual expression. The proposed musical treatment explores rhythmic subdivisions, surprising accent placement and interlocking patterns that leave space for dancers to answer. The genre reference is a foundation, not a universal tempo requirement for every encounter. Curated music references below are research candidates, not approved production tracks. Research references provide no recording, choreography, remix or distribution rights.
+Develop choreography with credited practitioners and preserve individual expression. The proposed musical treatment explores rhythmic subdivisions, surprising accent placement and interlocking patterns that leave space for dancers to answer. The genre reference is a foundation, not a universal tempo requirement for every encounter. Two creative track references are now owner-approved below; the remaining recommendations still await selection. Research references provide no recording, choreography, remix or distribution rights.
 
 ## Movement on foot and on skates
 
@@ -47,9 +47,16 @@ Native acceptance tests must cover:
 - Multiplayer lag, late joins, missing assets, offline fallback and complete cleanup.
 - Frame/tick stability, memory and startup comparisons, preserving features and participation without arbitrary caps or regressions.
 
-## Curated listening references — audition candidates
+## Owner-approved track references — October 12, 2026
 
-These are researched recommendations, not owner-selected production tracks. Source-based research verified titles/credits/links; no audio audition or exact beat/drop analysis was performed. Proposed scene placements need listening and playtesting.
+- **DJ Rashad — [Let It Go](https://hyperdub.bandcamp.com/track/dj-rashad-let-it-go):** approved big-combo/finale reference.
+- **Traxman — [Footworkin On Air](https://traxmanmu.bandcamp.com/track/footworkin-on-air):** approved neighborhood-skating reference.
+
+These two selections are owner-approved creative references. Remaining shortlist tracks below are recommendations only. Approval does not itself establish recording/synchronization/distribution clearance, implemented playback, or exact timing analysis.
+
+## Research shortlist and remaining audition candidates
+
+The two selections named above are owner-approved references; all other entries remain researched recommendations, not selected production tracks. Source-based research verified titles/credits/links; no audio audition or exact beat/drop analysis was performed. Proposed scene placements need listening and playtesting.
 
 | Artist / track | Proposed audition role | Listening link |
 |---|---|---|

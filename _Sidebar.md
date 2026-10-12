@@ -17,7 +17,8 @@
 - [🌍 World Physics](World-Physics)
 
 ### 🎨 Street Culture
-- [🎶 Music-Driven Dances & Mob Bosses](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses)
+- [🎶 Reactive Music, Dances & Mob Bosses](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses)
+- [⚡ Hardtekkas & Tekkistas To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Hardtekkas)
 - [🔊 Phonkistas & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas)
 - [🎹 Cumbias Rival Gang & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War)
 - [🔥 Gabberina's Campaign & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign)

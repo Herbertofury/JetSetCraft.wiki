@@ -4,6 +4,12 @@
 
 Tracking: [Cumbias issue #28](https://github.com/Herbertofury/JetSetCraft/issues/28) · [Gabberina campaign issue #27](https://github.com/Herbertofury/JetSetCraft/issues/27)
 
+## Major requirement: music-driven dances and themed bosses
+
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+
+See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
+
 ## Identity and experience
 **The Cumbias** are another major competing gang alongside Gabberina's, centered on an amazing **Mexican cumbia** identity. Give them their own elite skating, dancing, music, fashion, crew personality and challenging events. They should feel like a fully realized rival, not a Gabberina reskin.
 
@@ -14,6 +20,10 @@ The existing quality direction applies: entrances, musical reveals and playable 
 - Build an original contemporary Mexican cumbia street-performance identity through considered fashion, typography, color, animation and staging. Research the selected scene/substyle; avoid flattening distinct traditions into generic stereotypes.
 - Explore a keyboard-duel-inspired challenge as one option suggested by the supplied track title: rival phrases escalate into a spectacular playable answer-and-response finale. This is a proposal, not a claim that the reference audio has been analyzed.
 - Contrast and complement Gabberina's intense gabber identity through a distinctive musical and movement language, while retaining boss-level mastery, fair counterplay and serious competitive stakes.
+
+### Owner dance-video collection
+
+The owner supplied three Cumbias dance videos, tracked as **CUM-DANCE-001**, **CUM-DANCE-002** and **CUM-DANCE-003** in the [extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses). All original URLs are preserved there; each was attempted read-only and remains pending visual/audio review. No footwork or music observations are claimed from inaccessible clips. Add future references by faction/mob/style while preserving the earlier Spotify references below.
 
 ## Owner music references
 - [Sin Miedo — MUNDIAL DE LOS TECLADISTAS: Luciano Creiner vs Luvi (Octavos De Final)](https://open.spotify.com/track/6VUMSxWQiL6Sj5zbl9nzBX?si=6dd0b78b44b24991)

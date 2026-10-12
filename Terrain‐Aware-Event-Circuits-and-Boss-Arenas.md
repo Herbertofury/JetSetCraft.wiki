@@ -165,6 +165,16 @@ Share the musical timeline with [reactive music and choreography](Music‐Driven
 
 Provide low-flash/static-light, reduced motion, brightness/effect density and audio controls, plus visible hazard cues when muted. Avoid rapid high-contrast full-screen flashes and preserve opponent/obstacle visibility. Effects quality can scale without changing gameplay, scoring or the catalogue of available routines. Synchronize meaningful cues and deterministic seeds rather than sending every particle.
 
+
+### Nether and End: rave staging at any time
+
+**Explicit owner requirement:** Nether and End courses and arena events always qualify for the full music-synchronized rave presentation, independent of the Overworld day/night cycle. Do not gate their lights, lasers, musical reveals or combo-reactive crew spectacle on a night-time check. This means throughout an active event, not permanent effects after it finishes.
+
+Use dimension identity/event context for eligibility rather than assuming a low local block-light value: lava, luminous blocks and player lighting must not accidentally disable the show. Preserve Nether/End-specific material palettes, lighting contrast and readable routes/hazards. Keep the same reduced-flash/no-strobe, brightness and effect controls, no real light-block/time/weather changes, event-owned cleanup and performance requirements. Source-themed isolated boss rooms inherit this presentation policy through the event manifest.
+
+- [ ] Verify Nether and End event rave staging remains eligible at every Overworld time, in bright and dark local areas, and after teleport/reconnect.
+- [ ] Verify finish/cancel/restart removes only event-owned effects and preserves vanilla surroundings; accessibility controls remain effective.
+
 ## Lifecycle and recovery: despawn safely, not merely quickly
 
 Session states: PREPARING → READY → ACTIVE → ENDING → CLOSED; cancellation uses the same idempotent cleanup path. Only ACTIVE scores. Every collider, marker, decal, actor and modifier has one owner UUID/revision.

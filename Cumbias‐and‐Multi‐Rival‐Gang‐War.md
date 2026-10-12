@@ -6,7 +6,7 @@ Tracking: [Cumbias issue #28](https://github.com/Herbertofury/JetSetCraft/issues
 
 ## Major requirement: music-driven dances and themed bosses
 
-High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas and Gabberina's each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
+High-priority owner requirement: every mob needs amazing music-generated/driven dances with meaningful, fun variety and goosebump-level presentation. Cumbias, Phonkistas, Gabberina's and Hardtekkas each need exceptional signature dances. When a major faction owns a mob gang, its boss becomes a music-driven, mob-themed human leader tied to the controller; the explicit example is **Hakken Horse**, a human dressed like a horse for a Gabberina-controlled horse gang. Preserve source mobs and existing takeover/power-removal, surprise-challenge and independent-defeat rules.
 
 See the [canonical requirement and extendable reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) and [shared high-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Generation technology, detailed timing/rig criteria and final boss roster remain design work. This is a required quality target and backlog, not an implementation claim.
 
@@ -38,10 +38,10 @@ The track title/artist was checked against Spotify's public page. The playlist l
 ## Role in the multi-rival gang-control campaign
 The owner requested a competing gang like Gabberina's. Integrate the Cumbias into the shared gang-war framework rather than a disconnected encounter list. The following shared-system applications are proposed design details to finalize:
 
-1. The player, Gabberina's and the Cumbias compete for influence/control of normal mob gangs.
+1. The player, Gabberina's, Cumbias, Phonkistas and Hardtekkas compete for influence/control of normal mob gangs.
 2. Capture, defend, reclaim and counterattack choices change the campaign and the rivals' available mob-inspired ability combinations.
-3. Apply the established control-to-power principle consistently: fully taking a source gang away from a rival removes that source gang's corresponding borrowed ability from that rival. Track each rival separately; weakening one must not silently weaken or strengthen the other.
-4. Keep mixed ability kits distinctive and readable through crew roles, telegraphs, cooldowns, recovery windows and deliberate combinations. Do not just assign both rival gangs identical powers with different colors.
+3. Apply the established control-to-power principle consistently: fully taking a source gang away from a rival removes that source gang's corresponding borrowed ability from that rival. Track each rival separately; weakening one must not silently weaken or strengthen another.
+4. Keep mixed ability kits distinctive and readable through crew roles, telegraphs, cooldowns, recovery windows and deliberate combinations. Do not just assign all rival gangs identical powers with different colors.
 5. Provide meaningful rivalry progression and lasting defeat states. Define whether each rival has its own finale and how the overall campaign resolves; defeating one must not erase progress against the other.
 
 ### Ownership model questions to resolve
@@ -56,7 +56,7 @@ Use the established surprise-appearance framework as a shared campaign feature: 
 For the Cumbias, give the reveal its own cumbia music handoff, performance staging, dance/skate entrance and challenge identity. Detailed eligibility and probability remain to be tuned.
 
 - Resolve and preserve the original event result and rewards first.
-- If both rival gangs qualify, choose or explicitly stage the outcome through a defined arbitration rule. Do not accidentally start overlapping events or competing audio.
+- If multiple rival gangs qualify, choose or explicitly stage the outcome through a defined arbitration rule. Do not accidentally start overlapping events or competing audio.
 - Full player takeover must remove obsolete eligibility and associated borrowed powers; use current control state.
 - Keep the surprise special with fair frequency and clean participation/exit rules. Prevent duplicate callbacks and recursive encore chains.
 - Respect defeated-rival and completed-campaign states. Optional rematches must not silently undo a victory.
@@ -72,7 +72,7 @@ For the Cumbias, give the reveal its own cumbia music handoff, performance stagi
 - [ ] Review both owner references directly and define the specific Mexican cumbia musical/dance/art direction.
 - [ ] Finalize original crew roster, visual identity, wardrobe, animations and challenge personalities.
 - [ ] Reconcile with current gang registry, territory, event, movement, music and compatibility architecture.
-- [ ] Define player/Gabberina/Cumbias control, shared influence, contested states and independent victory progression.
+- [ ] Define player/Gabberina/Cumbias/Phonkistas/Hardtekkas control, shared influence, contested states and independent victory progression.
 - [ ] Map supported source gangs to borrowed powers and distinct Cumbias ability combinations.
 - [ ] Implement full takeover → relevant rival power removal, including possible recapture restoration and in-flight ability transitions.
 - [ ] Prototype distinctive cumbia skate/dance challenges; evaluate the keyboard-duel/call-and-response concept.
@@ -91,4 +91,16 @@ See also: [Gabberina's campaign](https://github.com/Herbertofury/JetSetCraft/wik
 
 ## Additional rival: Phonkistas
 
-The owner selected **Phonkistas** for the phonk gang. See the [full Phonkistas design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29). The campaign now includes Gabberina's, Cumbias and Phonkistas as major competing crews. Reconcile rival-specific control/powers, shared-source influence, surprise-event arbitration and independent persistent defeat. Preserve each crew's distinct music and dance/skate identity. This expands the design backlog; no implementation is claimed.
+The owner selected **Phonkistas** for the phonk gang. See the [full Phonkistas design and to-do list](https://github.com/Herbertofury/JetSetCraft/wiki/Phonkistas) and [issue #29](https://github.com/Herbertofury/JetSetCraft/issues/29). The campaign now includes Gabberina's, Cumbias, Phonkistas and Hardtekkas as major competing crews. Reconcile rival-specific control/powers, shared-source influence, surprise-event arbitration and independent persistent defeat. Preserve each crew's distinct music and dance/skate identity. This expands the design backlog; no implementation is claimed.
+
+## Fourth rival: Hardtekkas and optional Tekkistas name
+
+The owner added [Hardtekkas](Hardtekkas), a separate hardtekk gang, with **Tekkistas** as an optional reputation-unlocked name through existing Friendly/Crew Naming Rights. See [issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31) for the faction-specific checklist and all three owner music references. Keep stable identity, personal/shared alias permissions and canonical reset; no numeric threshold or irreversible faction replacement is introduced. Gabberina's retains its jumpstyle/gabber/hardtekk blend and Hardtekk Tutorial.
+
+The current campaign roster is **Gabberina's, Cumbias, Phonkistas and Hardtekkas**, plus the player and source mob gangs. Reconcile four-rival influence/control, affected-rival source-power removal on full takeover, independent defeat and surprise-event arbitration. Ownership-aware mob-themed human bosses and solo-to-crew/head-to-head dance/skating apply to Hardtekkas as well. Preserve original event rewards, source mobs, existing features and performance/startup quality.
+
+- [ ] Extend shared influence/control, power-removal, boss selection and independent defeat tests to all four rivals, including simultaneous changes and save/reload.
+- [ ] Test multi-rival surprise eligibility and one clean event/music handoff, with no duplicate/recursive encores or revived defeated factions.
+- [ ] Integrate the major [reactive fight/trick-chain music and combo payoff goal](Music‐Driven-Dances-and-Mob‐Themed-Bosses#major-requirement-reactive-fight-trick-chain-and-combo-music) through [shared issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30): musical escalation and original announcer-style excitement without delaying controls/hits, incompatible layered tracks, copied recordings or arbitrary feature/participation caps.
+
+Design/backlog only; detailed mechanics and native verification remain pending.

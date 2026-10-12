@@ -101,6 +101,10 @@ Create original characters, outfits, choreography and assets. Use original or pr
 
 Audiovisual references still require direct review during design; this page does not claim they were independently analyzed.
 
+### Additional owner gabber dance reference
+
+**GAB-DANCE-001:** https://www.tiktok.com/@hardcoresanni/video/7686213149325921568 . The owner added this for Gabberina's gabber dance direction, alongside the established jumpstyle/gabber/hardtekk blend and earlier references. Read-only retrieval was attempted October 12, 2026 UTC and reported inaccessible; visual/audio review is pending. No movement, costume, music or timing observations are claimed. The [shared reference register](https://github.com/Herbertofury/JetSetCraft/wiki/Music%E2%80%90Driven-Dances-and-Mob%E2%80%90Themed-Bosses) preserves this exact URL and its review status. Use for research and original adaptation; the link does not grant creator-likeness, asset or music rights.
+
 ### Gabberina intended song references
 
 **GAB-MUSIC-002 · Gabberina's / general / intended song:** [I Need Your Lovin' (Like The Sunshine), Danny Ores](https://open.spotify.com/track/2tvhfItMoRiHmo9QuCnKem?si=c24fd0e2909843d7). The owner explicitly added this as a song reference to be used for Gabberina's. Spotify's public page was checked on October 12, 2026 UTC and identifies Danny Ores, 2025, duration 2:43. Audio, beat/bar/phrase structure and choreography timing have not been analyzed. Preserve the earlier G.A.B.B.E.R. reference and other supplied music/video references.

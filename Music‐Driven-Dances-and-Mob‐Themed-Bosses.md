@@ -341,4 +341,22 @@ Reference review status: the folder was opened and its image/video entries verif
 - [ ] Integrate Industrials with shared rival-control, challenge, choreography, music/lighting and safe-course systems, retaining fair counterplay and the performance/startup invariant.
 - [ ] Define any reputation title, progression thresholds and final music selections separately; none are approved by this naming decision.
 
-The owner also requested a Native American powwow-inspired music/dance crew. Its name and specific artistic references remain undecided; the naming suggestions are not approvals. Proposed research approach: ground music, dance and visual design in specific Native creators' references, with attribution, appropriate collaboration and permissions, rather than conflating distinct traditions or assuming ceremonial material is available for reuse.
+## Roster addition: Thundersteps / Drumrunners
+
+**Owner-selected name: Thundersteps.** This is the requested Native American powwow-inspired music/dance crew. **Drumrunners is an optional high-reputation name**, explicitly selected by the owner. Preserve Thundersteps as the base identity and stable gang ID; unlocking or selecting the alternate name must not reset ownership, reputation, powers or defeat progress. The exact qualifying reputation rank/threshold is not yet specified; do not invent a numerical level or silently reuse another crew's threshold.
+
+**THUNDER-DESIGN-001:** [owner-supplied costume/design reference](https://www.tiktok.com/@xay.balam/video/7675497186519420178). This is specifically a costume/design reference, not an approved music track or proof of a particular dance tradition. Visual review is pending. Do not infer the creator's identity, nation, cultural tradition or permission to reproduce clothing or ceremonial elements from a username or URL.
+
+This brings the current named music-crew roster to **eight**: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials and Thundersteps. Tekkistas and Drumrunners are reputation name options, not additional rival gangs. Earlier six- and seven-crew counts are historical, not limits.
+
+### Thundersteps implementation and acceptance backlog
+
+- [ ] Review THUNDER-DESIGN-001 and document the specific visible costume/design cues and provenance, separating observation from assumption.
+- [ ] Research music and movement with specific Native artists/dancers' sources; identify relevant traditions accurately and avoid conflating distinct nations or treating ceremonial material as generic reusable decoration. Seek appropriate collaboration and permissions for production assets.
+- [ ] Develop original, genre-grounded CPM member designs, detailed silhouettes and stable secondary motion at the shared character-quality bar.
+- [ ] Define and implement the high-reputation Drumrunners naming option using canonical player/gang reputation, clear unlock feedback and preserved stable identity/progress. Exact threshold remains a design decision.
+- [ ] Integrate the crew into shared rival challenges, ownership and power removal, entrances, music-driven solo/crew choreography, combo reactions, biome-aware courses and temporary rave presentation.
+- [ ] Validate fun, readability, cultural/artistic specificity, performance/startup, multiplayer and safe cleanup; preserve capabilities and avoid arbitrary content/population caps or regressions.
+
+These are requirements and planned work, not claims that assets, choreography, unlocks or gameplay have been implemented.
+

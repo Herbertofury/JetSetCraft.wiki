@@ -460,3 +460,18 @@ Recruitment challenges are distinct from Honkistas' random surprise-after-surpri
 - [ ] Attach exact-build native gameplay evidence and playtest memorable identity, collection satisfaction, crew attachment and replay variety before marking implementation complete.
 
 This records requirements and a proposed acceptance plan. No character, skin, recruitment flow or challenger screen is claimed implemented.
+
+
+### Honkistas roster additions: Tay, mennah and Plague
+
+Owner-selected October 13, 2026: add **Tay** and **mennah** as two named Honkistas members using the [smeepycats profile](https://www.tiktok.com/@smeepycats), and add **Plague** using the [slimthicccsenpai profile](https://www.tiktok.com/@slimthicccsenpai). Preserve these spellings, including lowercase mennah. They join Sav and PESTRiCA: five explicitly named members, not a roster cap.
+
+**Plague primary look, dance and costume reference:** [owner-selected clip](https://www.tiktok.com/@slimthicccsenpai/video/7550674610161863966). This specific clip takes priority for the main design; retain the profile for additional reference discovery. Detailed visual review is pending.
+
+All five share the high-reputation/level eligibility -> original challenger reveal -> individual challenge victory -> recruitment-unlock progression and reference-inspired unlockable skins. Give each distinctive detailed CPM models, memorable signature performances, genre-appropriate styling and stable hair/accessory motion. Exact thresholds, abilities, personalities and encounters remain design work.
+
+Profile review and exact visual-to-name mapping are pending. Do not guess which depicted person corresponds to Tay or mennah, invent biographies or imply endorsement. Confirm attribution and applicable production permissions for referenced likenesses/assets.
+
+- [ ] Review the profiles and specific Plague clip; establish individual reference mappings and model sheets.
+- [ ] Design each member's signature challenger encounter, recruitment behavior, crew choreography and skin variants.
+- [ ] Test distinct IDs, persistence, multiplayer, animation/physics, event cleanup and performance/startup without capability loss or regressions.

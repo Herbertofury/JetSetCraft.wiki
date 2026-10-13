@@ -14,6 +14,8 @@ Shared requirements: [music-driven choreography, reactive audio and crew systems
 2. **Rainbow Serpent — Basher Toe**. [Spotify reference](https://open.spotify.com/track/5e3hQsCx2qV3LyVD2NHyPu?si=aa3c12de45024298).
 3. **Babylon — The Halluci Nation, Northern Cree**. [Spotify reference](https://open.spotify.com/track/2114nB3U5O3UWSGRqyovqd?si=06b8041641144312).
 
+4. **Sisters — The Halluci Nation, Northern Voice**. [Spotify reference](https://open.spotify.com/track/6ZzHtu3SSeuG7vQ3LL7vjo?si=3193a2d394de40fc).
+
 Selected October 13, 2026. Track titles and artist names are checked against Spotify page metadata; detailed listening, beat/phrase analysis and in-game cue assignment remain pending. A song's selection does not by itself establish its cultural classification or validate a particular dance/costume pairing. Do not invent BPM, key, drops or performance observations.
 
 These are owner-selected track references. Playback, reactive rearrangement, synchronization and distribution must follow the actual authorized provider/asset capabilities. Preserve the project's reported Spotify permission context while verifying the scope needed for each implementation. Do not claim these songs are integrated, extract audio or infer stem/remix rights from the URLs. Retain an original/licensed game-native reactive-audio route.
@@ -26,7 +28,7 @@ Partial browser review: the post labels itself **creator-labeled AI-generated**,
 
 ## Implementation and acceptance backlog
 
-- [ ] Review the three selected tracks and record actual musical structure/cues, source provenance and permitted implementation capabilities.
+- [ ] Review the four selected tracks and record actual musical structure/cues, source provenance and permitted implementation capabilities.
 - [ ] Research specific Native creator/dancer references and appropriate collaboration; keep music, costume and dance origins clearly documented.
 - [ ] Develop original, distinct member model sheets, genre-grounded outfits, detailed CPM rigs, expressive faces and stable hair/accessory motion.
 - [ ] Prototype signature dances, moving skate choreography, crew formations, entrances and combo-reactive musical payoffs with readable gameplay.

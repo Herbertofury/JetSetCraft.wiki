@@ -401,3 +401,16 @@ The desired character is theatrically unhinged, unnerving, surprising and more c
 - [ ] Review CLOWN-MUSIC-001 and CLOWN-DESIGN-001; create an original Honkistas entrance, music transformation and readable high-challenge prototype.
 - [ ] Integrate rewards/progress safety, campaign state, multiplayer synchronization, accessibility and complete temporary-event cleanup.
 - [ ] Native-playtest surprise, intensity, fairness, replay variety and performance; attach evidence before claiming the mechanic is implemented.
+
+
+### Honkistas combined costume, dance and music reference
+
+**CLOWN-COMBINED-001 — owner-selected October 13, 2026:** [pestrica.fan.page video](https://www.tiktok.com/@pestrica.fan.page/video/7693937868900797710).
+
+The owner explicitly selected this clip for **costume, dance and music** inspiration. Preserve all three reference roles. The accompanying [pestrica.fan.page profile](https://www.tiktok.com/@pestrica.fan.page) is an additional discovery/source link; do not treat every profile post as individually reviewed or approved. The account name does not establish original authorship or asset rights.
+
+Detailed audiovisual review is pending. Record observed clothing/silhouette, dance phrases/contacts/transitions and identifiable musical cues only after direct inspection; do not invent track metadata. Relate reviewed cues to Honkistas' original CPM designs, high-challenge nested surprise entrance, recognizable clown-styled music takeover, and normal/skating crew choreography. Retain CLOWN-DESIGN-001 and CLOWN-MUSIC-001 as separate references rather than replacing them.
+
+- [ ] Review the specific clip across costume, dance and music, identifying original sources where available.
+- [ ] Select relevant original design and movement targets and test them in playable on-foot/skating sequences.
+- [ ] Resolve production permissions and authorized music/animation sources; a reference link alone is not an implementation or redistribution license.

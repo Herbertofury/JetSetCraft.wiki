@@ -311,3 +311,34 @@ The new pages contain six Krumpaz and seven Footworkas researched listening cand
 Owner requirement: full rave lights, lasers and music/chain-combo reactions are available throughout active Nether and End courses and boss events regardless of Overworld time. Use dimension/event context, not a night check or local darkness threshold; nearby lava and luminous blocks must not suppress the show. Preserve biome-native palettes, route readability, reduced-flash/no-strobe and brightness controls. Effects remain temporary and session-owned, clearing on event completion/cancellation without modifying world time, weather or real light blocks. Source-themed boss rooms inherit this rule through their event manifest.
 
 See [course presentation and acceptance tests](Terrain‐Aware-Event-Circuits-and-Boss-Arenas#nether-and-end-rave-staging-at-any-time). Design requirement only; native implementation/testing remains open.
+
+
+## Genre-specific CPM character quality
+
+**Owner requirement, October 13, 2026:** the non-mob, music-genre gang members should be memorable, richly detailed CPM characters with excellent hair physics and attractive movement. The supplied [quality-reference collection](https://drive.google.com/drive/folders/1WILlzLBan19eQyfLMbi3gBXY_AmyfFVi) sets a model-detail and movement-quality target. Access remains controlled by the owner's Drive permissions.
+
+**Explicit clothing clarification:** create appropriate clothing, styling, hair and accessories for each gang's music genre instead of copying the reference outfits. Reference character species, identity, costume and exact design are not required replacements for the human music-gang brief. Preserve each crew's recognizable identity and varied individual members.
+
+Reference review status: the folder was opened and its image/video entries verified. The WamzeeWoozy-2096527696905822261-2.png still was visually inspected: layered hair, dimensional silhouette, expressive face, detailed clothing geometry and textures provide useful quality cues. Its associated three-second MP4 was opened and a rendered frame inspected; this is not a complete motion/physics audit or proof of a particular CPM implementation. Remaining reference review and asset provenance are pending.
+
+### Character implementation and acceptance backlog
+
+- [ ] Review the full reference collection and record concrete silhouette, face, hair, rigging, material and movement targets; retain source attribution and review status.
+- [ ] Build original genre-specific model sheets for Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas and Industrials, with distinct silhouettes and member variation.
+- [ ] Prototype CPM-compatible hair secondary motion and suitable accessory/clothing motion through dance, high-speed skating, grinds, spins, jumps, landings and abrupt stops. Verify support on the actual selected CPM version before promising a feature.
+- [ ] Verify stable settling, collision/clipping control, readable faces and silhouettes, terrain/contact correctness and clean animation transitions. Include multiplayer, pause/resume, teleport, reload and event cleanup tests.
+- [ ] Connect character presentation to the existing music-driven solo/crew choreography, entrances, rival challenges and combo reactions without forcing player controls.
+- [ ] Profile model loading, animation, physics, rendering, allocations and worst-frame cost. Improve speed and startup alongside the feature work without losing approved capabilities, introducing arbitrary content/population caps or causing regressions.
+- [ ] Attach native captures and exact-build evidence before claiming these characters or physics are implemented. Confirm reuse rights separately from using a reference for inspiration.
+
+## Roster addition: Industrials
+
+**Owner-selected name: Industrials.** This is the industrial-dance gang. It extends the six previously named music crews to seven named crews; older six-crew headings are historical rather than a roster limit. Earlier suggested alternative industrial names and reputation titles were not selected.
+
+**IND-DANCE-001:** [owner-supplied industrial dance reference](https://www.tiktok.com/@psr1257_12/video/7693819463061359886). Preserve the exact source; detailed visual review is pending. Do not infer specific choreography, clothing, performers or music from the URL alone.
+
+- [ ] Review IND-DANCE-001 and develop a distinctive industrial dance/musical identity, genre-appropriate clothing and original CPM character designs.
+- [ ] Integrate Industrials with shared rival-control, challenge, choreography, music/lighting and safe-course systems, retaining fair counterplay and the performance/startup invariant.
+- [ ] Define any reputation title, progression thresholds and final music selections separately; none are approved by this naming decision.
+
+The owner also requested a Native American powwow-inspired music/dance crew. Its name and specific artistic references remain undecided; the naming suggestions are not approvals. Proposed research approach: ground music, dance and visual design in specific Native creators' references, with attribution, appropriate collaboration and permissions, rather than conflating distinct traditions or assuming ceremonial material is available for reuse.

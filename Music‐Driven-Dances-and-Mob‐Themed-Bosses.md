@@ -374,3 +374,30 @@ The current named roster now has **nine crews**: Gabberina's, Cumbias, Phonkista
 - [ ] Review CLOWN-DESIGN-001 and develop original clown-themed CPM member designs at the shared detail, hair/secondary-motion and genre-specific styling quality bar.
 - [ ] Define the musical and dance identity, including whether clown phonk is the final direction, while keeping the crew distinctive from Phonkistas.
 - [ ] Apply the shared rival, choreography, combo/music/rave, safe-course and performance/startup requirements. Preserve readable gameplay and varied members; implementation remains pending.
+
+
+### Honkistas special role: surprise after the surprise
+
+**Explicit owner requirement:** Honkistas are a special, randomly appearing high-challenge gang. After a player finishes a gang-related event and then defeats its already-random rival challenge, Honkistas can appear as a further, more intense clown-themed challenge. The intended sequence is **gang event completion → random rival challenge → rival defeated → possible Honkistas takeover**. The trigger is the victory over the intervening challenge, not merely completion of the original event. Support eligible events associated with any gang; do not silently restrict this to Gabberina's.
+
+The desired character is theatrically unhinged, unnerving, surprising and more challenging: a manic clown-show escalation with memorable entrances and a distinctive performance. Express that through fictional characterization, choreography, audiovisual direction and gameplay rather than a clinical diagnosis. It must be genuinely fun to overcome, with readable counterplay rather than opaque or unavoidable punishment.
+
+**Music takeover requirement:** twist the preceding encounter's music into a more clown-themed treatment so the player recognizes the takeover. **CLOWN-MUSIC-001:** [owner-supplied clown music/tone reference](https://www.tiktok.com/@honeymiauuuu/video/7683964537854364946). Detailed audiovisual review is pending; no title, artist, exact musical technique or specific audio asset is inferred from the link.
+
+#### Proposed encounter design and acceptance checks
+
+- Treat the Honkistas follow-on as its own event state with a single authoritative trigger decision after the preceding rival victory. Define eligibility, probability, progression gating, cooldown/repeat behavior and encounter intensity; no numerical rates or thresholds have been chosen by the owner.
+- Record the already-earned event/rival victory and rewards before handing off. Prevent duplicate rewards, duplicate spawns and multiple clients independently rolling the same encounter. Define decline/exit/failure and recovery behavior without erasing earned progress.
+- Arbitrate overlapping rival and Honkistas triggers. Explicitly decide whether any further chain can occur and prevent unintended recursive spawning. This safety requirement must not become an arbitrary content/roster/participation cap.
+- Give the takeover a recognizable reveal and escalating original clown choreography, fake-outs and musical responses. Fake-outs must still have learnable tells and fair escape/counter windows. Keep player control responsive and hazards readable through peak effects.
+- Explore an original/licensed clown arrangement that echoes the preceding motif and then transforms its timbre, accents and phrasing. These musical techniques are proposals pending reference review. Use only assets/provider capabilities with actual remix/synchronization rights; a Spotify selection alone is not a stem or remix pipeline. Retain a coherent original reactive-score fallback.
+- Keep shared music ownership clear: transition from the defeated rival's cue to one Honkistas score rather than playing competing full tracks. Coordinate music, entrance, choreography, combo responses and temporary lighting with the same event timeline.
+- Reconcile special-spawn eligibility with established faction defeat/ownership rules. Do not silently respawn a permanently defeated gang, restore stripped powers or invent immunity to campaign rules; define any exception explicitly.
+- Reuse safe biome/terrain-aware course staging and cleanup. Do not destroy builds or strand the player when escalating or switching arenas; preserve canonical return and interruption recovery.
+- Test each supported preceding gang/event type, random challenge wins/losses, simultaneous victories, multiplayer lag/late join, duplicate/out-of-order messages, save/reload, disconnect, death, dimension transitions and cancellation.
+- Test musical handoff with missing/unsupported sources, muted play and reduced-flash/no-strobe options. Profile client/server frame/tick time, allocation, streaming, networking and startup, preserving capabilities and avoiding regressions.
+
+- [ ] Specify the authoritative nested-encounter state machine and unresolved eligibility/progression decisions.
+- [ ] Review CLOWN-MUSIC-001 and CLOWN-DESIGN-001; create an original Honkistas entrance, music transformation and readable high-challenge prototype.
+- [ ] Integrate rewards/progress safety, campaign state, multiplayer synchronization, accessibility and complete temporary-event cleanup.
+- [ ] Native-playtest surprise, intensity, fairness, replay variety and performance; attach evidence before claiming the mechanic is implemented.

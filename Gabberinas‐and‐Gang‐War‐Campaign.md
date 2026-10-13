@@ -159,3 +159,20 @@ The owner selected **Phonkistas** for the phonk gang. See the [full Phonkistas d
 [Hardtekkas](Hardtekkas) is now the fourth major rival, with reputation-unlocked **Tekkistas** as an optional name, tracked in [issue #31](https://github.com/Herbertofury/JetSetCraft/issues/31). The [multi-rival campaign](Cumbias‐and‐Multi‐Rival‐Gang‐War) must reconcile all four crews' control, source-power removal, ownership-aware bosses, surprise arbitration and independent persistent defeats. Gabberina's keeps its explicit jumpstyle/gabber/hardtekk blend and Hardtekk Tutorial reference.
 
 The owner's major [reactive fight/trick-chain music and combo payoff goal](Music‐Driven-Dances-and-Mob‐Themed-Bosses#major-requirement-reactive-fight-trick-chain-and-combo-music) is tracked with solo/crew choreography in [issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30). Apply the Killer Instinct-inspired level of musical interaction through original faction-specific audio, responsive combat/trick-chain feedback and memorable announcer-style payoffs; never delay controls/hits to match music, copy reference recordings, or introduce arbitrary feature/participation caps. Proposed technical criteria and tests live in the canonical specification. Design/backlog only.
+
+
+## Additional dance reference: nessamik2.3
+
+**Owner-selected dance reference, October 13, 2026:** https://www.tiktok.com/@nessamik2.3/video/7674600912932916502
+
+Preserve this alongside the earlier Gabberina's references for the signature dance/skating movement vocabulary. Detailed visual review is pending; do not infer exact steps, track, performer identity or choreography rights from the URL alone. Reference selection is not a claim of implemented animation.
+
+- [ ] Review the clip and record observable movement phrases, foot contacts, weight transfer, tempo/phrase relationships and useful transitions.
+- [ ] Adapt suitable cues into original music-driven on-foot and skating choreography, preserving Gabberina's jumpstyle/gabber/hardtekk identity, varied members and the shared CPM character/hair-motion quality requirement.
+- [ ] Test transitions, terrain contact, multiplayer timing, readability and performance without capability loss or regressions.
+
+### Current roster and special follow-on
+
+Earlier four-rival counts above are historical. The [shared music/dance specification](Music‐Driven-Dances-and-Mob‐Themed-Bosses) now records nine named crews: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials, Thundersteps and Honkistas. Reputation aliases do not create extra factions.
+
+The [Honkistas special encounter](Music‐Driven-Dances-and-Mob‐Themed-Bosses#honkistas-special-role-surprise-after-the-surprise) can follow victory over an already-random rival challenge after a gang event, including eligible Gabberina's challenges. Reconcile this explicitly staged follow-on with the older anti-recursion rule: prevent accidental duplicate/infinite triggers while supporting the owner-requested additional stage. Preserve already-earned results, independent defeat state and safe audiovisual/event handoff. Exact probabilities and progression gates remain unspecified.

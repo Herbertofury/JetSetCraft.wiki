@@ -360,3 +360,15 @@ This brings the current named music-crew roster to **eight**: Gabberina's, Cumbi
 
 These are requirements and planned work, not claims that assets, choreography, unlocks or gameplay have been implemented.
 
+
+
+## Requested expansion: clown-themed music crew
+
+The owner requested a distinct clown-themed gang, with clown phonk or a related musical direction under consideration. The final name and music selection are pending; suggested names are not approvals. This is an additional requested crew concept, separate from the eight currently named crews and the existing Phonkistas.
+
+**CLOWN-DESIGN-001:** [owner-supplied clown costume reference](https://www.tiktok.com/@s1535132ifj/video/7695717644472700180?is_from_webapp=1&sender_device=pc). Preserve this specifically as a costume/design reference. Visual review is pending; no specific outfit, performer identity, music track or reuse permission is inferred from its URL.
+
+- [ ] Record the owner-selected gang name when decided and reconcile roster links.
+- [ ] Review CLOWN-DESIGN-001 and develop original clown-themed CPM member designs at the shared detail, hair/secondary-motion and genre-specific styling quality bar.
+- [ ] Define the musical and dance identity, including whether clown phonk is the final direction, while keeping the crew distinctive from Phonkistas.
+- [ ] Apply the shared rival, choreography, combo/music/rave, safe-course and performance/startup requirements. Preserve readable gameplay and varied members; implementation remains pending.

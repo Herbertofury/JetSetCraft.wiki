@@ -414,3 +414,49 @@ Detailed audiovisual review is pending. Record observed clothing/silhouette, dan
 - [ ] Review the specific clip across costume, dance and music, identifying original sources where available.
 - [ ] Select relevant original design and movement targets and test them in playable on-foot/skating sequences.
 - [ ] Resolve production permissions and authorized music/animation sources; a reference link alone is not an implementation or redistribution license.
+
+
+## Named Honkistas members: Sav and PESTRiCA
+
+**Owner-selected members, October 13, 2026:**
+
+- **Sav**: full-character reference [ranmaruspov](https://www.tiktok.com/@ranmaruspov). The owner explicitly named her Sav.
+- **PESTRiCA**: full-character reference [pestrica.fan.page](https://www.tiktok.com/@pestrica.fan.page), extending CLOWN-COMBINED-001. Preserve this exact name capitalization. The trailing period in the latest pasted profile URL is treated as punctuation; the earlier exact profile link is retained.
+
+Make both standout, memorable Honkistas members with distinctive detailed CPM designs, recognizable silhouettes, hair/accessory secondary motion, expressive presentation and exceptional dance/skating performances. They are members of the same gang, not new factions or reputation aliases. Individual personalities, roles and ability kits need design; no invented biography is an owner-approved fact.
+
+Full profile review is pending. Record observed character traits and original attribution accurately; a fan-page username does not establish original authorship. Confirm applicable likeness and asset permissions before production reuse, and do not imply endorsement. Reference-inspired skins and original in-game characterization must preserve each member's recognizable identity.
+
+## Major progression goal: recruitable character collection
+
+**Explicit owner requirement:** high reputation unlocks opportunities to recruit memorable members from **each gang** into the player's own gang, including Sav and PESTRiCA. Aim for the satisfaction of discovering favorites and building a character collection that the owner described as Pokémon/“animo”-inspired. Do not turn this into generic interchangeable recruits or assume a particular implementation from the inspiration names. The intended loop centers on memorable individuals and meaningful crew collection; exact roster size is not capped by this documentation.
+
+### Challenger reveal and recruitment victory gate
+
+**Latest owner clarification:** use a Super Smash Bros.-inspired character-unlock flow: **reach the qualifying high level/reputation → present a dramatic challenger screen → defeat that specific character's challenge → unlock recruitment into the player's gang**. High reputation grants the opportunity, not automatic recruitment. The precise metric/rank/threshold and encounter rules remain unspecified; reconcile canonical gang reputation and any separate player level rather than silently equating them.
+
+Create original JetSetCraft presentation, art, audio and UI. The reference is the excitement and structure of a challenger reveal, not copying Smash assets or claiming its internal implementation. Character challenges should showcase that member's signature skating/dance/combat abilities as appropriate; the exact win condition is a design task rather than an assumed fight-to-death mechanic.
+
+Recruitment challenges are distinct from Honkistas' random surprise-after-surprise event. Define how the two interact; defeating a random rival encounter must not silently recruit every member or bypass individual unlock prerequisites.
+
+### Unlockable member skins
+
+**Explicit owner requirement:** unlock skins for these characters inspired by the supplied references. Keep each member recognizable while offering distinctive costumes/outfit variants and genre-appropriate styling. A skin is attached to a stable character identity, separate from recruiting that character and separate from renaming the gang. Individual skin unlock conditions are not yet selected. Do not introduce paid purchases, loot boxes, time-limited scarcity or stat bonuses without a separate design decision.
+
+### Proposed implementation and acceptance backlog
+
+- [ ] Define stable gang/member/skin IDs, named character catalogs, discoverability, individual profiles and a readable collection/crew-management interface.
+- [ ] Define canonical reputation/level eligibility and the threshold for each member; keep locked, eligible, challenge available, challenge active, defeated/unlocked and recruited states distinct.
+- [ ] Prototype an original challenger reveal with a strong musical entrance, clear character identity, readable challenge conditions and a safe transition to the encounter.
+- [ ] Build distinctive character challenges and a proposed retry route after loss, exit or interruption. Define retry timing and rewards without inventing approved numerical values or erasing prior progress.
+- [ ] Commit unlocks only on an authoritative valid victory; prevent duplicate unlocks, duplicate recruits, reward farming and bypass through repeated UI/network events.
+- [ ] Define whether recruitment creates a playable roster entry, summons an allied companion or transfers a persistent NPC; reconcile rival-roster continuity, world uniqueness, friendship/ownership, party assignment and safe release/dismissal behavior.
+- [ ] Preserve character identity/progress across skins, gang renames, save/reload, death, dimension changes and multiplayer reconnects. Define personal collection versus shared-world membership, host/server permissions and simultaneous recruitment conflicts.
+- [ ] Design unique model sheets and signature performances for Sav and PESTRiCA, then equivalent memorable recruits across all supported gangs. Keep reference review/provenance status explicit.
+- [ ] Implement reference-inspired cosmetic skin unlock/equip/preview and canonical restore, with compatible rigging, hair/clothing motion, equipment, skating and solo/crew choreography. Missing assets must fail safely without corrupting the roster.
+- [ ] Reconcile recruited members with existing borrowed powers, control, permanent faction defeat and Honkistas' special event. Cosmetic or roster changes must not restore stripped powers or revive defeated factions accidentally.
+- [ ] Test skill readability, fair win conditions, repeat attempts, reveal skip/reduced motion, muted cues, accessibility, late join, lag, duplicate/out-of-order events, rollback/reload and event cancellation.
+- [ ] Profile large character/skin catalogs, model loading, animation, secondary motion, networking, UI memory and startup. Improve performance in parallel without arbitrary collection/content/population caps, capability loss or regressions.
+- [ ] Attach exact-build native gameplay evidence and playtest memorable identity, collection satisfaction, crew attachment and replay variety before marking implementation complete.
+
+This records requirements and a proposed acceptance plan. No character, skin, recruitment flow or challenger screen is claimed implemented.

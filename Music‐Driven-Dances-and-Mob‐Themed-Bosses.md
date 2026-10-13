@@ -4,6 +4,12 @@
 
 **Shared tracking:** [High-priority issue #30](https://github.com/Herbertofury/JetSetCraft/issues/30).
 
+## Current MoccaSins identity and music register
+
+The owner finalized **MoccaSins** as the canonical name on October 13, 2026. **Thundersteps, Drumrunners, Neon Shawls, Rhythm Daughters and Powwow Dreamers** are unlockable alternative names for this same crew; they are not shortlist candidates or new factions. Preserve progression and stable identity. Exact unlock gates remain unspecified.
+
+The [MoccaSins register](MoccaSins) contains all **17 owner-selected tracks**, including the thirteen latest additions. Preserve the requested chill sequence **Atausiq – One → Ahiani: Elsewhere**; **Rod Crowhop** belongs to the normal soundtrack. Other chill tracks: Tribes, Savanna Sultana, and O i Og i O. Music implementation/listening verification remains backlog work, not a completed feature. This canonical name supersedes older Thundersteps base-name references throughout earlier design records.
+
 ## Required experience
 
 1. **Every mob gets amazing, music-driven dances with fun, meaningful variety.** The music must generate or drive the choreography, with memorable entrances, dances and challenge moments that aim to give players goosebumps. A single repeating generic loop or the same routine recolored across mobs does not meet the brief.
@@ -341,15 +347,15 @@ Reference review status: the folder was opened and its image/video entries verif
 - [ ] Integrate Industrials with shared rival-control, challenge, choreography, music/lighting and safe-course systems, retaining fair counterplay and the performance/startup invariant.
 - [ ] Define any reputation title, progression thresholds and final music selections separately; none are approved by this naming decision.
 
-## Roster addition: Thundersteps / Drumrunners
+## Roster addition: MoccaSins / unlockable names
 
-**Owner-selected name: Thundersteps.** This is the requested Native American powwow-inspired music/dance crew. **Drumrunners is an optional high-reputation name**, explicitly selected by the owner. Preserve Thundersteps as the base identity and stable gang ID; unlocking or selecting the alternate name must not reset ownership, reputation, powers or defeat progress. The exact qualifying reputation rank/threshold is not yet specified; do not invent a numerical level or silently reuse another crew's threshold.
+**Owner-selected name: MoccaSins (renamed from Thundersteps).** This is the requested Native American powwow-inspired music/dance crew. **Drumrunners is an optional high-reputation name**, explicitly selected by the owner. Use MoccaSins as the canonical display name and preserve the existing stable gang ID; unlocking or selecting the alternate name must not reset ownership, reputation, powers or defeat progress. The exact qualifying reputation rank/threshold is not yet specified; do not invent a numerical level or silently reuse another crew's threshold.
 
 **THUNDER-DESIGN-001:** [owner-supplied costume/design reference](https://www.tiktok.com/@xay.balam/video/7675497186519420178). This is specifically a costume/design reference, not an approved music track or proof of a particular dance tradition. **Partial visual/page review, October 13, 2026:** the cloud browser loaded the post. It explicitly displays “Creator labeled as AI-generated” and tags Mexico, Azteca and Maya; the caption names Humo De Bisonte. A viewed frame shows a feathered headpiece, long dark hair, dark patterned clothing and metallic-looking accessories. These are visible design cues, not verified cultural provenance. Preserve this as the owner's visual inspiration; do not label it verified powwow regalia/choreography, infer the creator's nation or assume permission to reproduce ceremonial elements. No music selection is implied by saving this costume reference.
 
-This brings the current named music-crew roster to **eight**: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials and Thundersteps. Tekkistas and Drumrunners are reputation name options, not additional rival gangs. Earlier six- and seven-crew counts are historical, not limits.
+This brings the current named music-crew roster to **eight**: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials and MoccaSins. Tekkistas and Drumrunners are reputation name options, not additional rival gangs. Earlier six- and seven-crew counts are historical, not limits.
 
-### Thundersteps implementation and acceptance backlog
+### MoccaSins implementation and acceptance backlog
 
 - [ ] Review THUNDER-DESIGN-001 and document the specific visible costume/design cues and provenance, separating observation from assumption.
 - [ ] Research music and movement with specific Native artists/dancers' sources; identify relevant traditions accurately and avoid conflating distinct nations or treating ceremonial material as generic reusable decoration. Seek appropriate collaboration and permissions for production assets.
@@ -366,7 +372,7 @@ These are requirements and planned work, not claims that assets, choreography, u
 
 **Owner-selected base name: Honkistas.** This is a distinct clown-themed gang, with clown phonk or a related musical direction under consideration. The owner explicitly approved all seven other suggested names as optional high-reputation unlocks: **Clownistas, Clownaz, Clownettes, Harlequinas, Jesterinas, Clownksters and Circusistas**. These are selectable names for the same gang, not separate factions. Preserve its stable gang ID, ownership, powers, reputation and defeat history when renaming. Exact unlock thresholds/order and music selections remain undefined.
 
-The current named roster now has **nine crews**: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials, Thundersteps and Honkistas. Earlier counts are historical; reputation aliases do not increase the faction count.
+The current named roster now has **nine crews**: Gabberina's, Cumbias, Phonkistas, Hardtekkas, Krumpaz, Footworkas, Industrials, MoccaSins and Honkistas. Earlier counts are historical; reputation aliases do not increase the faction count.
 
 **CLOWN-DESIGN-001:** [owner-supplied clown costume reference](https://www.tiktok.com/@s1535132ifj/video/7695717644472700180?is_from_webapp=1&sender_device=pc). Preserve this specifically as a costume/design reference. Visual review is pending; no specific outfit, performer identity, music track or reuse permission is inferred from its URL.
 

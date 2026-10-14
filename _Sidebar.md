@@ -14,6 +14,7 @@
 - [🛼 Ride Styles](Ride-Styles)
 - [🛠️ Ride Workshop, Parts & Enchantments](Ride-Workshop,-Parts-and-Enchantments)
 - [🏂 Ride Research & New Styles](Ride-Research-and-New-Styles)
+- [🚀 Approved Rides, Boostpack & Trick Combat](Approved-Ride-Expansion-and-Trick-Combat)
 - [⚡ Tricks, Combos & Flow](Tricks-Combos-and-Flow)
 - [🕺 Breakdance & Cyphers](Breakdance-and-Cyphers)
 - [🛤️ Grinding & Transfers](Grinding-and-Transfers)

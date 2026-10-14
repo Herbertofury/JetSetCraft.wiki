@@ -14,7 +14,9 @@ The user states they have full permission from Team Reptile to implement these i
 - Customize individual part colors/materials, graffiti, stickers, name, lighting, exhaust/trail shape, sound and combo-reactive VFX in the same [Ride Workshop](Ride-Workshop,-Parts-and-Enchantments).
 - Fully animated idle, ignition, sustained thrust, air correction, braking and cooldown. The pack should feel physically attached to the character; no floating pieces or clipping through wings.
 - Trick chains build boost charge. Distinct tricks, well-timed landings, transfers and creative routes increase efficiency; repeated trivial input does not generate infinite charge.
-- Ground burst, controlled air dash and optional advanced maneuver modules share explicit resources and cooldowns. Strong momentum should stay controllable at high speed.
+- Unlocking the boostpack grants real powered flight: takeoff from a standstill, sustained ascent and forward flight, hover, banking, diving, air-braking, air dashes and smooth landing. It works with or without a wingsuit and alongside every ride. Strong momentum must stay controllable at high speed.
+- Basic flight is part of the initial unlock, not withheld behind another upgrade or reduced to a short hop. Later modules add maneuver variety, handling specialization and customization.
+- The default free-roam experience should permit long, satisfying flights and recovery from a missed line. Any energy/heat tuning must support that fantasy, with generous, clear recovery rather than constant forced landings, fuel chores or mandatory trick grinding to stay airborne. Tricks reward stronger bursts, efficiency and expressive combos. Event-specific flight rules must be disclosed before entry and must not globally disable the unlocked free-roam feature.
 - Make pack tuning meaningful: acceleration, charge efficiency, sustained thrust, recovery and air control. Preserve cosmetic freedom independently of preferred mechanical tuning.
 - A dedicated compatible back-equipment/loadout arrangement should coexist with rides, armor and common backpack mods. Define mutually exclusive flight/thrust modules only where physics or slot conflicts require them; do not silently occupy chest armor.
 - Wingsuit and boostpack can be visually and mechanically combined through an explicit compatible build. No infinite free flight from repeatedly swapping equipment.
@@ -72,9 +74,8 @@ All receive distinctive sounds, animations, unlocks, customization and applicabl
 
 Primary movement references: [Bomb Rush Cyberfunk](https://store.steampowered.com/app/1353230/Bomb_Rush_Cyberfunk/), [HYPERFUNK](https://store.steampowered.com/app/3183480/HYPERFUNK/). See the [research comparison](Ride-Research-and-New-Styles) for other sources.
 
-
 ## Wingsuit plus every ride: required combination system
-The wingsuit must work with **all ride styles**, including the existing six and the approved snowboard, skis, ice skates, mountain bike, aquatic carveboard and mountainboard. It is a composable glide layer over the equipped ride, not a mutually exclusive replacement. Compatible boostpacks remain usable in the combination.
+The wingsuit must work with **all ride styles**, including the existing six and the approved snowboard, skis, ice skates, mountain bike, aquatic carveboard and mountainboard. It is a composable glide layer over the equipped ride, not a mutually exclusive replacement. Compatible boostpacks remain usable in the combination, including sustained powered flight.
 
 - Let players launch from a grind, jump, wall-ride, bike ramp, snow slope or water breach, deploy the wingsuit, perform style-specific aerial tricks, then land or reattach to a rail without resetting the combo solely because the movement mode changed.
 - Bikes/boards/skates remain visibly equipped with appropriate tucked, carried or riding poses; wing/pack deployment needs collision-free animation and readable silhouette.
@@ -92,3 +93,5 @@ Crafting is a one-to-one upgrade transaction: one eligible elytra becomes one wi
 A plain recipe output that discards input ItemStack metadata is insufficient. Implement and test an input-aware crafting result, including repair limits, damaged and enchanted inputs, full inventories, shift-click crafting, automation and rollback. If a future disassembly recipe is added, it must never duplicate the original elytra or its enchantments.
 
 Mending, Unbreaking and the glide durability/repair policy need explicit compatibility tests. Exact support must be verified against the actual target build; this section states the required behavior, not completed runtime support.
+
+

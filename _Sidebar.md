@@ -37,6 +37,7 @@
 
 - [📖 Mob Gangs — Overview](Mob-Gangs)
 - [⛏️ Vanilla Mob Gangs & Juniors](Vanilla-Mob-Gangs)
+- [🌌 Modern, Upcoming & Sift Gangs](Modern-and-Upcoming-Mob-Gangs)
 - [🧩 Modded Mob Gangs](Modded-Mob-Gangs)
 - [🎵 Per-Mob Music, Dance, Art & Unlocks](Gang-Profile-and-Reference-Standard)
 - [📻 Gang Wars & Boombox Master Spec](Gang-Wars-Boombox-and-Mob-Atlas)

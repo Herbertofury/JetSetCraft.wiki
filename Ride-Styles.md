@@ -70,3 +70,9 @@ The approved combat loop is **skate → dodge → trick → replenish ammunition
 
 **Quality gate:** keep vanilla-compatible movement selectable; preserve each ride's identity, survival persistence and multiplayer behavior; improve startup/runtime performance in parallel and verify frame-time lows without removing capabilities. Documentation approval is not implementation completion.
 
+
+## Approved expansion: Trick Trains & Create
+
+Make JetSetCraft a flagship **Create train addon**, with a vanilla minecart entry point and tested adapters for other train mods. An explicit, reversible **Trick Train** mode adds Denshattack-inspired handling, whole-train tricks, customizable skins/liveries, rival crew battles and mob trains while protecting the player-built train and its normal logistics. Future Codex/Claude work should inspect the owner’s installed Denshattack for measured movement and presentation comparisons.
+
+See [Trick Trains & Create](Trick-Trains-and-Create) and [implementation checklist #37](https://github.com/Herbertofury/JetSetCraft/issues/37). This is an approved development goal, not released functionality.

@@ -1,5 +1,17 @@
 # Roadmap
 
+## Required version priority and rapid-port architecture
+
+**1.20.1 → 1.21.1 → latest stable Minecraft → eventually all Minecraft versions.** This is the owner-approved order. The latest stable target must be resolved and pinned when its port begins. Broader coverage is a long-term goal, not an existing support claim.
+
+- [ ] Preserve and finish the Forge 1.20.1 baseline first.
+- [ ] Build a Stonecutter-style shared-code/version-adapter workflow and prove the 1.21.1 port next.
+- [ ] Reuse core gameplay, assets and behavioral tests; pin target-specific loaders, mappings, Java/build toolchains and optional integrations.
+- [ ] Add the latest stable release, then widen the tested matrix without silent feature/quality loss or performance regressions.
+
+Canonical design and implementation checklist: [Multi-version architecture](Developer-Architecture#owner-approved-multi-version-architecture).
+
+
 ## Latest approved rival roster: six crews
 
 The owner selected **[Krumpaz](Krumpaz)** for krump and **[Footworkas](Footworkas)** for Chicago footwork. They join Gabberina's, Cumbias, Phonkistas and Hardtekkas; this six-crew roster supersedes earlier four-rival expansion counts without deleting prior identities or requirements. [Implementation and music-audition backlog #33](https://github.com/Herbertofury/JetSetCraft/issues/33).

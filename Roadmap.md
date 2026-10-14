@@ -104,3 +104,12 @@ Owner-selected name for the phonk competing gang. [Full design and to-do list](h
 - [ ] Develop a distinctive phonk crew, skate/dance challenges and goosebump-worthy entrance/music/finale from the owner reference.
 - [ ] Integrate with Gabberina/Cumbias multi-rival control, borrowed-power removal, surprise challenges and independent persistent defeat; finalize contested influence and event arbitration.
 - [ ] Verify native gameplay, persistence, accessibility, licensing and performance/startup without regressions before release claims.
+
+## Major approved goal: Trick Trains and flagship Create integration
+
+[Full train design and installed-Denshattack research handoff](Trick-Trains-and-Create) · [Implementation checklist #37](https://github.com/Herbertofury/JetSetCraft/issues/37). Approved development goal; not shipped.
+
+- [ ] Deliver reversible Trick Train activation for vanilla minecarts and full player-built Create trains, then tested adapters for other train mods.
+- [ ] Build satisfying Denshattack-inspired whole-train handling, tricks, customizable skins/liveries and crew/mob train battles, with measured installed-game comparisons for future Codex/Claude work.
+- [ ] Integrate music, biome-safe temporary courses, train-to-ride/wingsuit transitions, progression and multiplayer.
+- [ ] Preserve actual construction, inventories, passengers, identity, schedules and railway behavior across events, failure and reload; prove performance and compatibility before release.

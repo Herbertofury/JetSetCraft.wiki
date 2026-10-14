@@ -27,9 +27,16 @@
 - [🎹 Cumbias Rival Gang & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Cumbias%E2%80%90and%E2%80%90Multi%E2%80%90Rival%E2%80%90Gang%E2%80%90War)
 - [🔥 Gabberina's Campaign & To-dos](https://github.com/Herbertofury/JetSetCraft/wiki/Gabberinas%E2%80%90and%E2%80%90Gang%E2%80%90War%E2%80%90Campaign)
 - [🎨 Graffiti](Graffiti)
-- [📻 Gang Wars, Boombox & Mob Atlas](Gang-Wars-Boombox-and-Mob-Atlas)
 - [🗺️ Hangouts, Territory & Reputation](Hangouts-Territory-and-Reputation)
 - [👥 Chapters, Posse & Mob Archetypes](Player-Chapters-Posse-and-Mob-Archetypes)
+
+### 🐾 Mob Gangs
+
+- [📖 Mob Gangs — Overview](Mob-Gangs)
+- [⛏️ Vanilla Mob Gangs & Juniors](Vanilla-Mob-Gangs)
+- [🧩 Modded Mob Gangs](Modded-Mob-Gangs)
+- [🎵 Per-Mob Music, Dance, Art & Unlocks](Gang-Profile-and-Reference-Standard)
+- [📻 Gang Wars & Boombox Master Spec](Gang-Wars-Boombox-and-Mob-Atlas)
 
 ### 🔬 Inspiration & Research
 - [🧭 Research Atlas](Inspiration-and-Research)

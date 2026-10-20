@@ -49,6 +49,20 @@ Use constrained, damped motion with bounded timesteps and stable attachment root
 - Provide reduced-secondary-motion options and readable effects without erasing the character's silhouette.
 - Follow the existing version/loader architecture and first-target priority; do not treat a CPM file as automatic compatibility with every target.
 
+## Embedded CPM structure checked on October 20, 2026
+
+A bounded read-only parse of the supplied file’s embedded definition passed its checksum without following its external cache link or executing model commands. This is structural evidence, not a native rendering or skating-physics pass.
+
+- 269 textured cube records, with a maximum parent chain of 10 and no unresolved non-vanilla parent IDs in the parsed definition. These are reference facts, not a minimum cube-count target for every NPC.
+- 92 records have at least one zero base dimension before render effects. Preserve intentional planes and extrusion semantics; do not discard a hair/cloth detail merely because its base box is flat.
+- The embedded PNG is 512×512, while the declared logical texture coordinate size is 2048×2048. Preserve that distinction when adapting UVs instead of blindly normalizing by PNG dimensions.
+- 20 animation definitions were found, including global, head-pitch, standing, sneaking and jumping pose bindings plus layer/value controls. Existing expressions and toggles must survive adaptation. Animation metadata alone does not establish physical hair/cloth simulation.
+- The file contains 174 per-face-UV effect records, 106 scale records, 5 hide records, 3 extrusion records, one scaling record and one remove-armor-offset record. These are effect records, not additional unique cubes. Preserve their ordering and ownership when importing.
+
+The skating secondary-motion layer must be composed with the existing rig and animation, not overwrite head-pitch, expression or pose channels. Root transforms, flat textured details, hidden layers and reset behavior need explicit tests in the actual NPC renderer. Native visual inspection and skating physics remain open below.
+
+Format interpretation was checked against the [official CPM source pin](https://github.com/tom5454/CustomPlayerModels/tree/129b76fc7561fb0947107fe45a954881ac774921). The supplied asset and embedded credit remain unchanged. [Implementation tracking #38](https://github.com/Herbertofury/JetSetCraft/issues/38).
+
 ## Implementation and acceptance checklist
 
 - [ ] Inspect the supplied CPM in a trusted local/native CPM workflow; inventory parts, hierarchy, materials, animations and any existing physics.

@@ -22,6 +22,7 @@
 - [🌍 World Physics](World-Physics)
 
 ### 🎨 Street Culture
+- [🎪 Honkistas NPC Quality & Skating Physics](https://github.com/Herbertofury/JetSetCraft/wiki/Honkistas%E2%80%90NPC%E2%80%90Quality%E2%80%90and%E2%80%90Skating%E2%80%90Physics)
 - [MoccaSins — Music & Unlockable Names](MoccaSins)
 - [💥 Krumpaz — Krump Crew](Krumpaz)
 - [👟 Footworkas — Chicago Footwork](Footworkas)

@@ -12,7 +12,7 @@ The circus/clown crew is the **Honkistas**. This reference supplements their exi
 - SHA-256: fdc031dae4f924f82cc748ecde24f7a6c777be6463c20bb0da3d9ce277884c26.
 - Container inspection: 130,127 bytes; valid checksum; embedded model/overflow data and a 256 × 256 preview image. No remote resource was fetched during this inspection.
 
-The owner selected this as the desired level of NPC detail and presentation, especially for the Honkistas. The embedded preview shows a strong theatrical face, long white hair and red/black circus styling. That preview is not a verified in-game render or a complete rig inspection. Geometry, materials, animation channels and existing physics still require direct model/runtime review.
+The owner selected this as the desired level of NPC detail and presentation, especially for the Honkistas. The embedded preview shows a strong theatrical face, long white hair and red/black circus styling. That preview is not a verified in-game render or a complete rig inspection. The later structural and native-preview checkpoints below add direct evidence; complete rig behavior and existing physics still require runtime review.
 
 Preserve creator credit and the original file. Use it as a quality reference, not permission to claim another creator's work as original. Confirm adaptation and redistribution rights before shipping the supplied model or derived assets. Do not publish private download links or assume a model-file checksum establishes a license.
 
@@ -59,13 +59,20 @@ A bounded read-only parse of the supplied file’s embedded definition passed it
 - 20 animation definitions were found, including global, head-pitch, standing, sneaking and jumping pose bindings plus layer/value controls. Existing expressions and toggles must survive adaptation. Animation metadata alone does not establish physical hair/cloth simulation.
 - The file contains 174 per-face-UV effect records, 106 scale records, 5 hide records, 3 extrusion records, one scaling record and one remove-armor-offset record. These are effect records, not additional unique cubes. Preserve their ordering and ownership when importing.
 
-The skating secondary-motion layer must be composed with the existing rig and animation, not overwrite head-pitch, expression or pose channels. Root transforms, flat textured details, hidden layers and reset behavior need explicit tests in the actual NPC renderer. Native visual inspection and skating physics remain open below.
+The skating secondary-motion layer must be composed with the existing rig and animation, not overwrite head-pitch, expression or pose channels. Root transforms, flat textured details, hidden layers and reset behavior need explicit tests in the actual NPC renderer. A bounded native preview is recorded below; actual NPC integration and skating physics remain open.
 
 Format interpretation was checked against the [official CPM source pin](https://github.com/tom5454/CustomPlayerModels/tree/129b76fc7561fb0947107fe45a954881ac774921). The supplied asset and embedded credit remain unchanged. [Implementation tracking #38](https://github.com/Herbertofury/JetSetCraft/issues/38).
 
+## Native reference preview checked on October 20, 2026
+
+The unchanged supplied model rendered successfully in the official CPM 0.6.27a Models preview under Minecraft 1.20.1 / Forge 47.4.28 in an isolated private test instance. Front, opposite-side and rear views were inspected. The actual render shows layered white hair, a sculpted crimson/black jester hat, gold costume trim, embroidered panels and detailed boots. The original embedded creator credit was visible. No skin was applied or uploaded, and the reference binary was not published.
+
+This is a native **reference-preview** checkpoint, not an implemented Honkistas NPC, an in-world skating test, or proof of existing secondary physics. Rig ownership, model-specific collision envelopes, authored pose composition and every skating/physics acceptance case remain open. The standalone original chain-solver prototype has 164 scalar assertions, not 164 native gameplay tests; it is not yet connected to this model or the JetSetCraft NPC renderer.
+
 ## Implementation and acceptance checklist
 
-- [ ] Inspect the supplied CPM in a trusted local/native CPM workflow; inventory parts, hierarchy, materials, animations and any existing physics.
+- [x] Inspect the unchanged supplied CPM in an isolated official native CPM preview, including front, side and rear appearance.
+- [ ] Complete rig/part ownership and animation-behavior review, including identifying any existing secondary physics.
 - [ ] Record reference/adaptation rights and retain credit before distributing assets.
 - [ ] Produce original Honkistas member sheets and in-game models at the selected quality level.
 - [ ] Separate rigid, animated and physics-driven parts with explicit ownership and collision envelopes.

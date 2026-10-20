@@ -481,3 +481,12 @@ Profile review and exact visual-to-name mapping are pending. Do not guess which 
 - [ ] Review the profiles and specific Plague clip; establish individual reference mappings and model sheets.
 - [ ] Design each member's signature challenger encounter, recruitment behavior, crew choreography and skin variants.
 - [ ] Test distinct IDs, persistence, multiplayer, animation/physics, event cleanup and performance/startup without capability loss or regressions.
+
+
+## Honkistas CPM quality benchmark and skating physics (2026-10-20)
+
+The owner supplied **PierrotThefreakCircus-Model.cpmmodel** as the desired NPC-quality benchmark, specifically for the Honkistas. Preserve the embedded credit **Model by: Hibrook | Game for: Neko Bueno**. The container checksum and embedded preview were inspected; the actual rig, animation and existing physics are not yet native-verified.
+
+Hair and eligible loose costume/accessory parts must respond to skating acceleration, braking, turns, spins, airtime, landings, grinds and dance, with anchored roots, damping, collision handling and clean state resets. A generic looping sway is not sufficient. Preserve the existing named members, aliases, recruitment, skin unlocks and nested-surprise encounter.
+
+[Full quality, physics and acceptance specification](https://github.com/Herbertofury/JetSetCraft/wiki/Honkistas%E2%80%90NPC%E2%80%90Quality%E2%80%90and%E2%80%90Skating%E2%80%90Physics) · [Mod implementation checklist #38](https://github.com/Herbertofury/JetSetCraft/issues/38). These are required development goals, not a claim that the supplied model is licensed for redistribution or that the feature is shipped.

@@ -46,10 +46,11 @@
 
 ### 🔬 Inspiration & Research
 - [🧭 Research Atlas](Inspiration-and-Research)
-- [🛹 Street Sports, Movement & Rides](Research-Street-Movement-and-Rides)
-- [🎨 Graffiti, Music & Audio](Research-Graffiti-Music-and-Audio)
-- [🎞️ Animation, Models & Creators](Research-Animation-Models-and-Creators)
-- [🧰 Frameworks, Java & Bedrock](Research-Frameworks-Java-and-Bedrock)
+- [🔎 Visual research browser](https://herbertofury.github.io/JetSetCraft/research.html)
+- [🛹 Games, Movement & Rides](Research-Street-Movement-and-Rides)
+- [🎨 Music, Graffiti & Audio](Research-Graffiti-Music-and-Audio)
+- [🎞️ Art, Animation & Creators](Research-Animation-Models-and-Creators)
+- [🧰 Engineering & Performance](Research-Frameworks-Java-and-Bedrock)
 
 ### 🧩 Play & Compatibility
 - [⛏️ Crafting & Survival](Crafting-and-Survival)
